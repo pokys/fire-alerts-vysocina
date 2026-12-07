@@ -432,7 +432,8 @@ SUMMARY:🚗 dopravní nehoda - Jihlava
 LOCATION:Jihlava
 GEO:49.388394;15.619241
 URL:geo:49.388394,15.619241
-DESCRIPTION:📍 Kosov\, Jihlava\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihlava)
+DESCRIPTION:📍 Kosov\, Jihlava\n💬 Dn 1 OA\, 1 zraněná osoba. Provedeno zajiš
+ tění místa.\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423373061
@@ -469,5 +470,17 @@ LOCATION:Borovnice
 GEO:49.667229;16.202548
 URL:geo:49.667229,16.202548
 DESCRIPTION:📍 Borovnice\, Žďár nad Sázavou\n\n🚒 CAS (Borovnice)
+END:VEVENT
+BEGIN:VEVENT
+UID:423376061
+DTSTART:20261207T170101Z
+DTEND:20261207T180101Z
+DTSTAMP:20261207T170101Z
+SUMMARY:🔥 technologie - Cetoraz
+LOCATION:Cetoraz
+GEO:49.449321;14.962982
+URL:geo:49.449321,14.962982
+DESCRIPTION:📍 Cetoraz\, Pelhřimov\n\n🚒 CAS (HS Pacov)\n🚒 CAS (HS Pacov)\n🚒 
+ CAS (Pacov)\n🚒 CAS (Obrataň)\n🚒 DA (Cetoraz)
 END:VEVENT
 END:VCALENDAR
