@@ -481,9 +481,10 @@ SUMMARY:🔥 technologie - Cetoraz
 LOCATION:Cetoraz
 GEO:49.449321;14.962982
 URL:geo:49.449321,14.962982
-DESCRIPTION:📍 Cetoraz\, Pelhřimov\n\n🚒 CAS (HS Pacov)\n🚒 CAS (HS Pacov)\n🚒 
- CAS (Pacov)\n🚒 CAS (Obrataň)\n🚒 DA (Cetoraz)\n🚒 vyšetřovací automobil (ÚO 
- Pelhřimov)
+DESCRIPTION:📍 Cetoraz\, Pelhřimov\n💬 Požár izolace budovy v ZD. Bez zranění
+ . Provedena lokalizace a likvidace.\n\n🚒 CAS (HS Pacov)\n🚒 CAS (HS Pacov)\
+ n🚒 CAS (Pacov)\n🚒 CAS (Obrataň)\n🚒 DA (Cetoraz)\n🚒 vyšetřovací automobil (
+ ÚO Pelhřimov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423377061
@@ -494,7 +495,8 @@ SUMMARY:🛠️ ostatní - Nové Město na Moravě
 LOCATION:Monseova\, Nové Město na Moravě
 GEO:49.564838;16.075765
 URL:geo:49.564838,16.075765
-DESCRIPTION:📍 Monseova\, Nové Město na Moravě\, Žďár nad Sázavou\n\n🚒 CAS (
- CHS Žďár nad Sázavou)
+DESCRIPTION:📍 Monseova\, Nové Město na Moravě\, Žďár nad Sázavou\n💬 Zajiště
+ ní prasklého potrubí u topení po technické závadě.\n\n🚒 CAS (CHS Žďár nad 
+ Sázavou)
 END:VEVENT
 END:VCALENDAR
