@@ -442,8 +442,8 @@ DTEND:20261207T180101Z
 DTSTAMP:20261207T170101Z
 SUMMARY:🔥 technologie - Cetoraz
 LOCATION:Cetoraz
-GEO:49.449321;14.962982
-URL:geo:49.449321,14.962982
+GEO:49.449160;14.963432
+URL:geo:49.449160,14.963432
 DESCRIPTION:📍 Cetoraz\, Pelhřimov\n💬 Požár izolace budovy v ZD. Bez zranění
  . Provedena lokalizace a likvidace.\n\n🚒 CAS (HS Pacov)\n🚒 CAS (HS Pacov)\
  n🚒 CAS (Pacov)\n🚒 CAS (Obrataň)\n🚒 DA (Cetoraz)\n🚒 vyšetřovací automobil (
@@ -471,7 +471,8 @@ SUMMARY:🛠️ ostatní - Sedletín
 LOCATION:Sedletín
 GEO:49.706669;15.556452
 URL:geo:49.706669,15.556452
-DESCRIPTION:📍 Veselá\, Sedletín\, Havlíčkův Brod\n\n🚒 CAS (HS Chotěboř)
+DESCRIPTION:📍 Veselá\, Sedletín\, Havlíčkův Brod\n💬 Technická pomoc v RD.\n
+ \n🚒 CAS (HS Chotěboř)
 END:VEVENT
 BEGIN:VEVENT
 UID:423379061
