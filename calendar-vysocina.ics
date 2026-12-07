@@ -443,8 +443,8 @@ SUMMARY:🚗 dopravní nehoda - Rohy
 LOCATION:Rohy
 GEO:49.305821;16.004081
 URL:geo:49.305821,16.004081
-DESCRIPTION:📍 Rohy\, Třebíč\n\n🚒 CAS (CHS Třebíč)\n🚒 RZA (HS Velké Meziříčí
- )
+DESCRIPTION:📍 Rohy\, Třebíč\n💬 Dopravní nehoda 1 OA se zraněním 1 osoby. Za
+ jištění místa zásahu.\n\n🚒 CAS (CHS Třebíč)\n🚒 RZA (HS Velké Meziříčí)
 END:VEVENT
 BEGIN:VEVENT
 UID:423374061
@@ -455,7 +455,8 @@ SUMMARY:🔥 budova - Žďár nad Sázavou
 LOCATION:Žďár nad Sázavou
 GEO:49.557678;16.006736
 URL:geo:49.557678,16.006736
-DESCRIPTION:📍 Veselíčko\, Žďár nad Sázavou\n\n🚒 CAS (CHS Žďár nad Sázavou)\
- n🚒 vyšetřovací automobil (ÚO Žďár nad Sázavou)
+DESCRIPTION:📍 Veselíčko\, Žďár nad Sázavou\n💬 Požár římsy od krbu. Uhašeno 
+ před příjezdem jednotek.\n\n🚒 CAS (CHS Žďár nad Sázavou)\n🚒 vyšetřovací au
+ tomobil (ÚO Žďár nad Sázavou)
 END:VEVENT
 END:VCALENDAR
