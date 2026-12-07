@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423302061
-DTSTART:20261205T125200Z
-DTEND:20261205T135200Z
-DTSTAMP:20261205T125200Z
-SUMMARY:🚗 dopravní nehoda - Puklice
-LOCATION:Puklice
-GEO:49.369682;15.621221
-URL:geo:49.369682,15.621221
-DESCRIPTION:📍 Studénky\, Puklice\, Jihlava\n💬 DN 1 OA\, náraz do stromu\,1 
- zraněná osoba. Zajištění místa nehody.\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS 
- Jihlava)
-END:VEVENT
-BEGIN:VEVENT
 UID:423305061
 DTSTART:20261205T140256Z
 DTEND:20261205T150256Z
@@ -433,8 +420,8 @@ SUMMARY:🛠️ ostatní - Jihlava
 LOCATION:Osvobození\, Jihlava
 GEO:49.405308;15.628657
 URL:geo:49.405308,15.628657
-DESCRIPTION:📍 Osvobození\, Helenín\, Jihlava\n💬 Pomoc imobilní osobě.\n\n🚒 
- CAS (CHS Jihlava)
+DESCRIPTION:📍 Osvobození\, Helenín\, Jihlava\n💬 Pomoc imobilní osobě. Spolu
+ prace se ZZS.\n\n🚒 CAS (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423365061
