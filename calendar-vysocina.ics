@@ -462,4 +462,15 @@ DESCRIPTION:📍 Monseova\, Nové Město na Moravě\, Žďár nad Sázavou\n💬
  ní prasklého potrubí u topení po technické závadě.\n\n🚒 CAS (CHS Žďár nad 
  Sázavou)
 END:VEVENT
+BEGIN:VEVENT
+UID:423378061
+DTSTART:20261207T184004Z
+DTEND:20261207T194004Z
+DTSTAMP:20261207T184004Z
+SUMMARY:🛠️ ostatní - Sedletín
+LOCATION:Sedletín
+GEO:49.706669;15.556452
+URL:geo:49.706669,15.556452
+DESCRIPTION:📍 Veselá\, Sedletín\, Havlíčkův Brod\n\n🚒 CAS (HS Chotěboř)
+END:VEVENT
 END:VCALENDAR
