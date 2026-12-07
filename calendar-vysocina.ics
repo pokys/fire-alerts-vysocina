@@ -469,7 +469,8 @@ SUMMARY:🛠️ dovoz vody - Borovnice
 LOCATION:Borovnice
 GEO:49.667229;16.202548
 URL:geo:49.667229,16.202548
-DESCRIPTION:📍 Borovnice\, Žďár nad Sázavou\n\n🚒 CAS (Borovnice)
+DESCRIPTION:📍 Borovnice\, Žďár nad Sázavou\n💬 Dovoz vody.\n\n🚒 CAS (Borovni
+ ce)
 END:VEVENT
 BEGIN:VEVENT
 UID:423376061
@@ -481,6 +482,19 @@ LOCATION:Cetoraz
 GEO:49.449321;14.962982
 URL:geo:49.449321,14.962982
 DESCRIPTION:📍 Cetoraz\, Pelhřimov\n\n🚒 CAS (HS Pacov)\n🚒 CAS (HS Pacov)\n🚒 
- CAS (Pacov)\n🚒 CAS (Obrataň)\n🚒 DA (Cetoraz)
+ CAS (Pacov)\n🚒 CAS (Obrataň)\n🚒 DA (Cetoraz)\n🚒 vyšetřovací automobil (ÚO 
+ Pelhřimov)
+END:VEVENT
+BEGIN:VEVENT
+UID:423377061
+DTSTART:20261207T171639Z
+DTEND:20261207T181639Z
+DTSTAMP:20261207T171639Z
+SUMMARY:🛠️ ostatní - Nové Město na Moravě
+LOCATION:Monseova\, Nové Město na Moravě
+GEO:49.564838;16.075765
+URL:geo:49.564838,16.075765
+DESCRIPTION:📍 Monseova\, Nové Město na Moravě\, Žďár nad Sázavou\n\n🚒 CAS (
+ CHS Žďár nad Sázavou)
 END:VEVENT
 END:VCALENDAR
