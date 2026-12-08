@@ -493,7 +493,8 @@ SUMMARY:🛠️ strom - Kamenice
 LOCATION:Kamenice
 GEO:49.357945;15.835375
 URL:geo:49.357945,15.835375
-DESCRIPTION:📍 Kamenice\, Jihlava\n\n🚒 DA (Kamenice (JI))
+DESCRIPTION:📍 Kamenice\, Jihlava\n💬 Odstranění stromu.\n\n🚒 DA (Kamenice (J
+ I))
 END:VEVENT
 BEGIN:VEVENT
 UID:423407061
@@ -527,7 +528,19 @@ SUMMARY:🚑 otevření/asistence - Velké Meziříčí
 LOCATION:Karlov\, Velké Meziříčí
 GEO:49.349762;16.024477
 URL:geo:49.349762,16.024477
-DESCRIPTION:📍 Karlov\, Velké Meziříčí\, Žďár nad Sázavou\n\n🚒 RZA (HS Velké
-  Meziříčí)
+DESCRIPTION:📍 Karlov\, Velké Meziříčí\, Žďár nad Sázavou\n💬 Otevření bytu.\
+ n\n🚒 RZA (HS Velké Meziříčí)
+END:VEVENT
+BEGIN:VEVENT
+UID:423411061
+DTSTART:20261208T111357Z
+DTEND:20261208T121357Z
+DTSTAMP:20261208T111357Z
+SUMMARY:🛠️ otevření bytu/auta - Třebíč
+LOCATION:Arbesova\, Třebíč
+GEO:49.208985;15.875593
+URL:geo:49.208985,15.875593
+DESCRIPTION:📍 Arbesova\, Horka-Domky\, Třebíč\n💬 Otevření rodinného domu.\n
+ \n🚒 CAS (CHS Třebíč)
 END:VEVENT
 END:VCALENDAR
