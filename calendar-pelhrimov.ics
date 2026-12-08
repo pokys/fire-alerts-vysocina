@@ -67,4 +67,16 @@ URL:geo:49.372144,14.969725
 DESCRIPTION:📍 Tyršova\, Černovice\, Pelhřimov\n💬 Transport pacienta na žádo
  st ZZS.\n\n🚒 CAS (HS Pacov)\n🚒 DA (Černovice)\n🚒 CAS (Černovice)
 END:VEVENT
+BEGIN:VEVENT
+UID:423394061
+DTSTART:20261208T083243Z
+DTEND:20261208T093243Z
+DTSTAMP:20261208T083243Z
+SUMMARY:🛠️ ostatní - Humpolec
+LOCATION:Horní náměstí\, Humpolec
+GEO:49.541354;15.359587
+URL:geo:49.541354,15.359587
+DESCRIPTION:📍 Horní náměstí\, Humpolec\, Pelhřimov\n\n🚒 CAS (HS Humpolec)\n
+ 🚒 AŽ (HS Humpolec)
+END:VEVENT
 END:VCALENDAR
