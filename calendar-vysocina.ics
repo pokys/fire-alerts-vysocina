@@ -498,4 +498,27 @@ URL:geo:49.544730,15.935254
 DESCRIPTION:📍 Radonín\, Žďár nad Sázavou\n💬 Vyproštění OA.\n\n🚒 CAS (CHS Žď
  ár nad Sázavou)
 END:VEVENT
+BEGIN:VEVENT
+UID:423402061
+DTSTART:20261208T101553Z
+DTEND:20261208T111553Z
+DTSTAMP:20261208T101553Z
+SUMMARY:🚑 transport pacienta - Bystřice nad Pernštejnem
+LOCATION:Krátká\, Bystřice nad Pernštejnem
+GEO:49.521726;16.255450
+URL:geo:49.521726,16.255450
+DESCRIPTION:📍 Krátká\, Bystřice nad Pernštejnem\, Žďár nad Sázavou\n💬 Trans
+ port pacienta na žádost ZZS.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)
+END:VEVENT
+BEGIN:VEVENT
+UID:423403061
+DTSTART:20261208T101611Z
+DTEND:20261208T111611Z
+DTSTAMP:20261208T101611Z
+SUMMARY:🛠️ strom - Kamenice
+LOCATION:Kamenice
+GEO:49.357945;15.835375
+URL:geo:49.357945,15.835375
+DESCRIPTION:📍 Kamenice\, Jihlava\n\n🚒 DA (Kamenice (JI))
+END:VEVENT
 END:VCALENDAR
