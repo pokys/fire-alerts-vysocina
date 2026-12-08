@@ -5,17 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423337061
-DTSTART:20261206T162443Z
-DTEND:20261206T172443Z
-DTSTAMP:20261206T162443Z
-SUMMARY:🛠️ měření koncentrace - Jihlava
-LOCATION:Srázná\, Jihlava
-GEO:49.402941;15.589898
-URL:geo:49.402941,15.589898
-DESCRIPTION:📍 Srázná\, Jihlava\n💬 Měření koncentrace CO.
-END:VEVENT
-BEGIN:VEVENT
 UID:423340061
 DTSTART:20261206T182726Z
 DTEND:20261206T192726Z
@@ -24,7 +13,7 @@ SUMMARY:🛠️ otevření bytu/auta - Jihlava
 LOCATION:Polní\, Jihlava
 GEO:49.389067;15.596899
 URL:geo:49.389067,15.596899
-DESCRIPTION:📍 Polní\, Jihlava\n💬 Otevření bytu.
+DESCRIPTION:📍 Polní\, Jihlava\n💬 Otevření bytu.\n\n🚒 CAS (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423341061
@@ -35,7 +24,7 @@ SUMMARY:🚑 otevření/asistence - Jihlava
 LOCATION:Březinova\, Jihlava
 GEO:49.401101;15.605163
 URL:geo:49.401101,15.605163
-DESCRIPTION:📍 Březinova\, Jihlava\n💬 Otevření bytu.
+DESCRIPTION:📍 Březinova\, Jihlava\n💬 Otevření bytu.\n\n🚒 CAS (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423342061
@@ -538,7 +527,8 @@ SUMMARY:🚗 bez zranění - Chotěboř
 LOCATION:Chotěboř
 GEO:49.705536;15.714803
 URL:geo:49.705536,15.714803
-DESCRIPTION:📍 Chotěboř\, Havlíčkův Brod\n\n🚒 CAS (HS Chotěboř) ×2
+DESCRIPTION:📍 Chotěboř\, Havlíčkův Brod\n💬 DN 1 OA\, 1 zraněná osoba. Prove
+ deno zajištění místa nehody.\n\n🚒 CAS (HS Chotěboř) ×2
 END:VEVENT
 BEGIN:VEVENT
 UID:423431061
@@ -574,6 +564,7 @@ LOCATION:Senožaty
 GEO:49.567627;15.196715
 URL:geo:49.567627,15.196715
 DESCRIPTION:📍 Senožaty\, Pelhřimov\n\n🚒 CAS (HS Humpolec)\n🚒 RZA (HS Humpol
- ec)\n🚒 CAS (Hořice)\n🚒 CAS (Senožaty)\n🚒 CAS (Košetice)
+ ec)\n🚒 CAS (Hořice)\n🚒 vozidlo účelové - SxS (Hořice)\n🚒 CAS (Senožaty)\n🚒
+  CAS (Košetice)
 END:VEVENT
 END:VCALENDAR
