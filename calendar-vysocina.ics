@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423343061
-DTSTART:20261206T201907Z
-DTEND:20261206T211907Z
-DTSTAMP:20261206T201907Z
-SUMMARY:🚗 bez zranění - Krucemburk
-LOCATION:Krucemburk
-GEO:49.699238;15.881137
-URL:geo:49.699238,15.881137
-DESCRIPTION:📍 Krucemburk\, Havlíčkův Brod\n💬 DN 1 OA v příkopu\, bez zraněn
- í\, bez úniku PHM. Zajištění místa nehody\, protipozážní opatření. Provede
- no vytažení OA zpět na silnici.\n\n🚒 CAS (HS Chotěboř)\n🚒 CAS (Ždírec nad 
- Doubravou)
-END:VEVENT
-BEGIN:VEVENT
 UID:423344061
 DTSTART:20261206T210851Z
 DTEND:20261206T220851Z
