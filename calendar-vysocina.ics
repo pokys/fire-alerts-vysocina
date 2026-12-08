@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423325061
-DTSTART:20261206T065238Z
-DTEND:20261206T075238Z
-DTSTAMP:20261206T065238Z
-SUMMARY:🚑 spolupráce ZZS - Luka nad Jihlavou
-LOCATION:Školní\, Luka nad Jihlavou
-GEO:49.373952;15.702088
-URL:geo:49.373952,15.702088
-DESCRIPTION:📍 Školní\, Luka nad Jihlavou\, Jihlava\n💬 Asistence ZZS.\n\n🚒 C
- AS (CHS Jihlava)\n🚒 DA (Luka nad Jihlavou)\n🚒 CAS (Luka nad Jihlavou)
-END:VEVENT
-BEGIN:VEVENT
 UID:423329061
 DTSTART:20261206T095323Z
 DTEND:20261206T105323Z
@@ -435,7 +423,7 @@ SUMMARY:🛠️ otevření bytu/auta - Jihlava
 LOCATION:Březinova\, Jihlava
 GEO:49.402985;15.597177
 URL:geo:49.402985,15.597177
-DESCRIPTION:📍 Březinova\, Jihlava\n\n🚒 CAS (CHS Jihlava)
+DESCRIPTION:📍 Březinova\, Jihlava\n💬 Otevření bytu.\n\n🚒 CAS (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423381061
@@ -446,7 +434,8 @@ SUMMARY:🚗 úklid místa - Jihlava
 LOCATION:Jihlava
 GEO:49.393940;15.557297
 URL:geo:49.393940,15.557297
-DESCRIPTION:📍 Pístov\, Jihlava\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihlava)
+DESCRIPTION:📍 Pístov\, Jihlava\n💬 DN 2 x OA\, bez zranění.\n\n🚒 CAS (CHS Ji
+ hlava)\n🚒 RZA (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423384061
@@ -457,9 +446,9 @@ SUMMARY:🔥 vozidlo - Jamné
 LOCATION:Jamné
 GEO:49.425011;15.671943
 URL:geo:49.425011,15.671943
-DESCRIPTION:📍 Jamné\, Jihlava\n\n🚒 CAS (CHS Jihlava)\n🚒 CAS (CHS Jihlava)\n
- 🚒 RZA (CHS Jihlava)\n🚒 zařízení hasicí kontinuelní vysokotlaké (CHS Jihlav
- a)\n🚒 vyšetřovací automobil (ÚO Jihlava)
+DESCRIPTION:📍 Jamné\, Jihlava\n💬 Požár NA.\n\n🚒 CAS (CHS Jihlava)\n🚒 CAS (C
+ HS Jihlava)\n🚒 RZA (CHS Jihlava)\n🚒 zařízení hasicí kontinuelní vysokotlak
+ é (CHS Jihlava)\n🚒 vyšetřovací automobil (ÚO Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423386061
