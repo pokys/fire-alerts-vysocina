@@ -669,7 +669,8 @@ LOCATION:Dalečín
 GEO:49.594001;16.263353
 URL:geo:49.594001,16.263353
 DESCRIPTION:📍 Veselí\, Dalečín\, Žďár nad Sázavou\n💬 DN 1 OA bez zranění. V
- ytažení OA z příkopu.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)
+ ytažení OA z příkopu.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)\n🚒 VYA (CHS Ž
+ ďár nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423506061
@@ -719,5 +720,17 @@ GEO:49.406445;14.944303
 URL:geo:49.406445,14.944303
 DESCRIPTION:📍 Sudkův Důl\, Obrataň\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 C
  AS (HS Pacov)
+END:VEVENT
+BEGIN:VEVENT
+UID:423510061
+DTSTART:20261209T231653Z
+DTEND:20261210T001653Z
+DTSTAMP:20261209T231653Z
+SUMMARY:🛠️ strom - Obrataň
+LOCATION:Obrataň
+GEO:49.429591;14.914450
+URL:geo:49.429591,14.914450
+DESCRIPTION:📍 Hrobská Zahrádka\, Obrataň\, Pelhřimov\n💬 Odstranění stromu.\
+ n\n🚒 CAS (HS Pacov)
 END:VEVENT
 END:VCALENDAR
