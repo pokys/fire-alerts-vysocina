@@ -89,6 +89,19 @@ SUMMARY:🚗 dopravní nehoda - Obrataň
 LOCATION:Obrataň
 GEO:49.427438;14.927590
 URL:geo:49.427438,14.927590
-DESCRIPTION:📍 Obrataň\, Pelhřimov\n\n🚒 CAS (HS Pacov)
+DESCRIPTION:📍 Obrataň\, Pelhřimov\n💬 DN kamionu mimo vozovku\, bez zranění.
+ \n\n🚒 CAS (HS Pacov)
+END:VEVENT
+BEGIN:VEVENT
+UID:423487061
+DTSTART:20261209T155822Z
+DTEND:20261209T165822Z
+DTSTAMP:20261209T155822Z
+SUMMARY:🚗 dopravní nehoda - Humpolec
+LOCATION:Humpolec
+GEO:49.524625;15.375757
+URL:geo:49.524625,15.375757
+DESCRIPTION:📍 Humpolec\, Pelhřimov\n\n🚒 CAS (HS Humpolec)\n🚒 RZA (HS Humpol
+ ec)
 END:VEVENT
 END:VCALENDAR
