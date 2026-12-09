@@ -732,4 +732,16 @@ URL:geo:49.655503,15.897305
 DESCRIPTION:📍 Vojnův Městec\, Žďár nad Sázavou\n💬 Odstranění stromu.\n\n🚒 D
  A (Vojnův Městec)\n🚒 CAS (Vojnův Městec)
 END:VEVENT
+BEGIN:VEVENT
+UID:423512061
+DTSTART:20261209T234954Z
+DTEND:20261210T004954Z
+DTSTAMP:20261209T234954Z
+SUMMARY:🛠️ strom - Rudolec
+LOCATION:Rudolec
+GEO:49.469117;15.825209
+URL:geo:49.469117,15.825209
+DESCRIPTION:📍 Rudolec\, Žďár nad Sázavou\n💬 Odstranění stromu.\n\n🚒 DA (Rud
+ olec)
+END:VEVENT
 END:VCALENDAR
