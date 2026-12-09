@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423375061
-DTSTART:20261207T165030Z
-DTEND:20261207T175030Z
-DTSTAMP:20261207T165030Z
-SUMMARY:🛠️ dovoz vody - Borovnice
-LOCATION:Borovnice
-GEO:49.667229;16.202548
-URL:geo:49.667229,16.202548
-DESCRIPTION:📍 Borovnice\, Žďár nad Sázavou\n💬 Dovoz vody.\n\n🚒 CAS (Borovni
- ce)
-END:VEVENT
-BEGIN:VEVENT
-UID:423376061
-DTSTART:20261207T170101Z
-DTEND:20261207T180101Z
-DTSTAMP:20261207T170101Z
-SUMMARY:🔥 technologie - Cetoraz
-LOCATION:Cetoraz
-GEO:49.449160;14.963432
-URL:geo:49.449160,14.963432
-DESCRIPTION:📍 Cetoraz\, Pelhřimov\n💬 Požár izolace budovy v ZD. Bez zranění
- . Provedena lokalizace a likvidace.\n\n🚒 CAS (HS Pacov)\n🚒 CAS (HS Pacov)\
- n🚒 CAS (Pacov)\n🚒 CAS (Obrataň)\n🚒 DA (Cetoraz)\n🚒 vyšetřovací automobil (
- ÚO Pelhřimov)
-END:VEVENT
-BEGIN:VEVENT
 UID:423377061
 DTSTART:20261207T171639Z
 DTEND:20261207T181639Z
@@ -574,7 +548,7 @@ SUMMARY:🚗 úklid místa - Prosetín
 LOCATION:Prosetín
 GEO:49.530381;16.370875
 URL:geo:49.530381,16.370875
-DESCRIPTION:📍 Brťoví\, Prosetín\, Žďár nad Sázavou\n\n🚒 CAS (HS Bystřice na
- d Pernštejnem)
+DESCRIPTION:📍 Brťoví\, Prosetín\, Žďár nad Sázavou\n💬 OA mimo komunikaci\, 
+ bez zranění\, bez úniku PHL.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)
 END:VEVENT
 END:VCALENDAR
