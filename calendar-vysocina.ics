@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423351061
-DTSTART:20261207T063619Z
-DTEND:20261207T073619Z
-DTSTAMP:20261207T063619Z
-SUMMARY:🚗 se zraněním - Velké Meziříčí
-LOCATION:Velké Meziříčí
-GEO:49.343929;16.005214
-URL:geo:49.343929,16.005214
-DESCRIPTION:📍 Velké Meziříčí\, Žďár nad Sázavou\n💬 DN 2 OA. Vyproštění jedn
- é zraněné osoby. Zajištění místa nehody. Řízení dopravy.\n\n🚒 DA (HS Velké
-  Meziříčí)\n🚒 CAS (HS Velké Meziříčí)\n🚒 RZA (HS Velké Meziříčí)
-END:VEVENT
-BEGIN:VEVENT
 UID:423352061
 DTSTART:20261207T065401Z
 DTEND:20261207T075401Z
@@ -512,7 +499,8 @@ SUMMARY:⚠️ planý poplach - Jihlava
 LOCATION:Jihlava
 GEO:49.458837;15.608916
 URL:geo:49.458837,15.608916
-DESCRIPTION:📍 Červený Kříž\, Jihlava\n\n🚒 CAS (CHS Jihlava) ×2
+DESCRIPTION:📍 Červený Kříž\, Jihlava\n💬 Požár ohlášeným čidlem EPS na PCO -
+  planý poplach.\n\n🚒 CAS (CHS Jihlava) ×2
 END:VEVENT
 BEGIN:VEVENT
 UID:423444061
@@ -523,8 +511,9 @@ SUMMARY:🚗 dopravní nehoda - Kožlí
 LOCATION:Kožlí
 GEO:49.679417;15.240568
 URL:geo:49.679417,15.240568
-DESCRIPTION:📍 Kožlí\, Havlíčkův Brod\n💬 DN 2 OA\, 1 zraněná osoba.\n\n🚒 CAS
-  (HS Ledeč nad Sázavou)
+DESCRIPTION:📍 Kožlí\, Havlíčkův Brod\n💬 DN 2 x OA\, jedna zraněná osoba. Za
+ jištění místa události.\n\n🚒 CAS (HS Ledeč nad Sázavou)\n🚒 elektrocentrála
+  přenosná (HS Ledeč nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423445061
@@ -547,7 +536,8 @@ SUMMARY:🚑 spolupráce ZZS - Třešť
 LOCATION:Havlíčkova\, Třešť
 GEO:49.296547;15.474291
 URL:geo:49.296547,15.474291
-DESCRIPTION:📍 Havlíčkova\, Třešť\, Jihlava\n\n🚒 CAS (HS Třešť)
+DESCRIPTION:📍 Havlíčkova\, Třešť\, Jihlava\n💬 Asistence ZZS.\n\n🚒 CAS (HS T
+ řešť)
 END:VEVENT
 BEGIN:VEVENT
 UID:423448061
