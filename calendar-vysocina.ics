@@ -538,4 +538,16 @@ URL:geo:49.679417,15.240568
 DESCRIPTION:📍 Kožlí\, Havlíčkův Brod\n💬 DN 2 OA\, 1 zraněná osoba.\n\n🚒 CAS
   (HS Ledeč nad Sázavou)
 END:VEVENT
+BEGIN:VEVENT
+UID:423445061
+DTSTART:20261209T043804Z
+DTEND:20261209T053804Z
+DTSTAMP:20261209T043804Z
+SUMMARY:🛠️ odstranění překážky - Radešínská Svratka
+LOCATION:Radešínská Svratka
+GEO:49.508446;16.085037
+URL:geo:49.508446,16.085037
+DESCRIPTION:📍 Radešínská Svratka\, Žďár nad Sázavou\n💬 Asistence PČR.\n\n🚒 
+ CAS (CHS Žďár nad Sázavou)
+END:VEVENT
 END:VCALENDAR
