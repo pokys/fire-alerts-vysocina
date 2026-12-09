@@ -720,4 +720,16 @@ URL:geo:49.429591,14.914450
 DESCRIPTION:📍 Hrobská Zahrádka\, Obrataň\, Pelhřimov\n💬 Odstranění stromu.\
  n\n🚒 CAS (HS Pacov)
 END:VEVENT
+BEGIN:VEVENT
+UID:423511061
+DTSTART:20261209T234129Z
+DTEND:20261210T004129Z
+DTSTAMP:20261209T234129Z
+SUMMARY:🛠️ strom - Vojnův Městec
+LOCATION:Vojnův Městec
+GEO:49.655503;15.897305
+URL:geo:49.655503,15.897305
+DESCRIPTION:📍 Vojnův Městec\, Žďár nad Sázavou\n💬 Odstranění stromu.\n\n🚒 D
+ A (Vojnův Městec)\n🚒 CAS (Vojnův Městec)
+END:VEVENT
 END:VCALENDAR
