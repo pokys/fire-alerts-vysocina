@@ -503,4 +503,15 @@ URL:geo:49.518043,16.260869
 DESCRIPTION:📍 Jívová\, Bystřice nad Pernštejnem\, Žďár nad Sázavou\n💬 Trans
  port pacienta na žádost ZZS.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)
 END:VEVENT
+BEGIN:VEVENT
+UID:423471061
+DTSTART:20261209T132154Z
+DTEND:20261209T142154Z
+DTSTAMP:20261209T132154Z
+SUMMARY:🚑 transport pacienta - Mastník
+LOCATION:Mastník
+GEO:49.180200;15.826653
+URL:geo:49.180200,15.826653
+DESCRIPTION:📍 Mastník\, Třebíč\n\n🚒 CAS (CHS Třebíč)\n🚒 CAS (Stařeč)
+END:VEVENT
 END:VCALENDAR
