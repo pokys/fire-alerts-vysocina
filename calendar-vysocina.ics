@@ -549,4 +549,17 @@ GEO:49.296547;15.474291
 URL:geo:49.296547,15.474291
 DESCRIPTION:📍 Havlíčkova\, Třešť\, Jihlava\n\n🚒 CAS (HS Třešť)
 END:VEVENT
+BEGIN:VEVENT
+UID:423448061
+DTSTART:20261209T050712Z
+DTEND:20261209T060712Z
+DTSTAMP:20261209T050712Z
+SUMMARY:⚠️ planý poplach - Třebíč
+LOCATION:Znojemská\, Třebíč
+GEO:49.203483;15.884543
+URL:geo:49.203483,15.884543
+DESCRIPTION:📍 Znojemská\, Horka-Domky\, Třebíč\n💬 Požár ohlášený systémem e
+ lektrické požární signalizace. Průzkumem bylo zjištěno\, že se jedná o pla
+ ný poplach.\n\n🚒 CAS (CHS Třebíč)\n🚒 CAS (CHS Třebíč)
+END:VEVENT
 END:VCALENDAR
