@@ -502,4 +502,27 @@ DESCRIPTION:📍 Znojemská\, Horka-Domky\, Třebíč\n💬 Požár ohlášený 
  lektrické požární signalizace. Průzkumem bylo zjištěno\, že se jedná o pla
  ný poplach.\n\n🚒 CAS (CHS Třebíč)\n🚒 CAS (CHS Třebíč)
 END:VEVENT
+BEGIN:VEVENT
+UID:423457061
+DTSTART:20261209T090640Z
+DTEND:20261209T100640Z
+DTSTAMP:20261209T090640Z
+SUMMARY:🛠️ otevření bytu/auta - Třebíč
+LOCATION:Vltavínská\, Třebíč
+GEO:49.204991;15.878855
+URL:geo:49.204991,15.878855
+DESCRIPTION:📍 Vltavínská\, Horka-Domky\, Třebíč\n\n🚒 CAS (CHS Třebíč)
+END:VEVENT
+BEGIN:VEVENT
+UID:423458061
+DTSTART:20261209T090729Z
+DTEND:20261209T100729Z
+DTSTAMP:20261209T090729Z
+SUMMARY:🛠️ ostatní - Světlá nad Sázavou
+LOCATION:Světlá nad Sázavou
+GEO:49.672939;15.388691
+URL:geo:49.672939,15.388691
+DESCRIPTION:📍 Horní Březinka\, Světlá nad Sázavou\, Havlíčkův Brod\n\n🚒 CAS
+  (HS Světlá nad Sázavou)
+END:VEVENT
 END:VCALENDAR
