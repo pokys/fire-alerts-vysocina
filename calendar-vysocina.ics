@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423377061
-DTSTART:20261207T171639Z
-DTEND:20261207T181639Z
-DTSTAMP:20261207T171639Z
-SUMMARY:🛠️ ostatní - Nové Město na Moravě
-LOCATION:Monseova\, Nové Město na Moravě
-GEO:49.564838;16.075765
-URL:geo:49.564838,16.075765
-DESCRIPTION:📍 Monseova\, Nové Město na Moravě\, Žďár nad Sázavou\n💬 Zajiště
- ní prasklého potrubí u topení po technické závadě.\n\n🚒 CAS (CHS Žďár nad 
- Sázavou)
-END:VEVENT
-BEGIN:VEVENT
 UID:423378061
 DTSTART:20261207T184004Z
 DTEND:20261207T194004Z
@@ -486,8 +473,8 @@ SUMMARY:🚑 spolupráce ZZS - Myslibořice
 LOCATION:Myslibořice
 GEO:49.105185;15.981640
 URL:geo:49.105185,15.981640
-DESCRIPTION:📍 Myslibořice\, Třebíč\n💬 Spolupráce s ZZS.\n\n🚒 CAS (HS Hrotov
- ice)
+DESCRIPTION:📍 Myslibořice\, Třebíč\n💬 Spolupráce se ZZS.\n\n🚒 CAS (HS Hroto
+ vice)
 END:VEVENT
 BEGIN:VEVENT
 UID:423481061
@@ -549,6 +536,55 @@ LOCATION:Prosetín
 GEO:49.530381;16.370875
 URL:geo:49.530381,16.370875
 DESCRIPTION:📍 Brťoví\, Prosetín\, Žďár nad Sázavou\n💬 OA mimo komunikaci\, 
- bez zranění\, bez úniku PHL.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)
+ bez zranění\, bez úniku provozních kapalin.Zabezpečení místa DN.\n\n🚒 CAS 
+ (HS Bystřice nad Pernštejnem)
+END:VEVENT
+BEGIN:VEVENT
+UID:423489061
+DTSTART:20261209T171010Z
+DTEND:20261209T181010Z
+DTSTAMP:20261209T171010Z
+SUMMARY:🛠️ strom - Košetice
+LOCATION:Košetice
+GEO:49.551103;15.139559
+URL:geo:49.551103,15.139559
+DESCRIPTION:📍 Košetice\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Košetice
+ )
+END:VEVENT
+BEGIN:VEVENT
+UID:423490061
+DTSTART:20261209T171501Z
+DTEND:20261209T181501Z
+DTSTAMP:20261209T171501Z
+SUMMARY:🛠️ strom - Nový Rychnov
+LOCATION:Nový Rychnov
+GEO:49.399980;15.320116
+URL:geo:49.399980,15.320116
+DESCRIPTION:📍 Sázava\, Nový Rychnov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 
+ DA (Nový Rychnov)\n🚒 CAS (Nový Rychnov)
+END:VEVENT
+BEGIN:VEVENT
+UID:423491061
+DTSTART:20261209T171839Z
+DTEND:20261209T181839Z
+DTSTAMP:20261209T171839Z
+SUMMARY:🛠️ měření koncentrace - Velké Meziříčí
+LOCATION:Na Výsluní\, Velké Meziříčí
+GEO:49.353318;16.024331
+URL:geo:49.353318,16.024331
+DESCRIPTION:📍 Na Výsluní\, Velké Meziříčí\, Žďár nad Sázavou\n\n🚒 CAS (HS V
+ elké Meziříčí)\n🚒 RZA (HS Velké Meziříčí)
+END:VEVENT
+BEGIN:VEVENT
+UID:423492061
+DTSTART:20261209T172150Z
+DTEND:20261209T182150Z
+DTSTAMP:20261209T172150Z
+SUMMARY:🛠️ otevření bytu/auta - Kamenice nad Lipou
+LOCATION:Tyršova\, Kamenice nad Lipou
+GEO:49.300295;15.074216
+URL:geo:49.300295,15.074216
+DESCRIPTION:📍 Tyršova\, Kamenice nad Lipou\, Pelhřimov\n\n🚒 CAS (HS Kamenic
+ e nad Lipou)
 END:VEVENT
 END:VCALENDAR
