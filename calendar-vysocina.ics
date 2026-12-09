@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423374061
-DTSTART:20261207T155254Z
-DTEND:20261207T165254Z
-DTSTAMP:20261207T155254Z
-SUMMARY:🔥 budova - Žďár nad Sázavou
-LOCATION:Žďár nad Sázavou
-GEO:49.557678;16.006736
-URL:geo:49.557678,16.006736
-DESCRIPTION:📍 Veselíčko\, Žďár nad Sázavou\n💬 Požár římsy od krbu. Uhašeno 
- před příjezdem jednotek.\n\n🚒 CAS (CHS Žďár nad Sázavou)\n🚒 vyšetřovací au
- tomobil (ÚO Žďár nad Sázavou)
-END:VEVENT
-BEGIN:VEVENT
 UID:423375061
 DTSTART:20261207T165030Z
 DTEND:20261207T175030Z
@@ -525,7 +512,8 @@ SUMMARY:🚑 spolupráce ZZS - Myslibořice
 LOCATION:Myslibořice
 GEO:49.105185;15.981640
 URL:geo:49.105185,15.981640
-DESCRIPTION:📍 Myslibořice\, Třebíč\n\n🚒 CAS (HS Hrotovice)
+DESCRIPTION:📍 Myslibořice\, Třebíč\n💬 Spolupráce s ZZS.\n\n🚒 CAS (HS Hrotov
+ ice)
 END:VEVENT
 BEGIN:VEVENT
 UID:423481061
@@ -547,7 +535,20 @@ SUMMARY:🚗 dopravní nehoda - Ždírec nad Doubravou
 LOCATION:Ždírec nad Doubravou
 GEO:49.735766;15.822121
 URL:geo:49.735766,15.822121
-DESCRIPTION:📍 Údavy\, Ždírec nad Doubravou\, Havlíčkův Brod\n\n🚒 CAS (HS Ch
- otěboř)\n🚒 CAS (Ždírec nad Doubravou)
+DESCRIPTION:📍 Údavy\, Ždírec nad Doubravou\, Havlíčkův Brod\n💬 DN OA a NA\,
+  bez zranění\, bez úniku provozních kapalin.\n\n🚒 CAS (HS Chotěboř)\n🚒 CAS
+  (Ždírec nad Doubravou)
+END:VEVENT
+BEGIN:VEVENT
+UID:423486061
+DTSTART:20261209T155129Z
+DTEND:20261209T165129Z
+DTSTAMP:20261209T155129Z
+SUMMARY:🛠️ otevření bytu/auta - Velká Bíteš
+LOCATION:Tyršova\, Velká Bíteš
+GEO:49.291346;16.222613
+URL:geo:49.291346,16.222613
+DESCRIPTION:📍 Tyršova\, Velká Bíteš\, Žďár nad Sázavou\n\n🚒 CAS (HS Velká B
+ íteš)
 END:VEVENT
 END:VCALENDAR
