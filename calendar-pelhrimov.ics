@@ -258,4 +258,16 @@ URL:geo:49.512162,15.173629
 DESCRIPTION:📍 Červená Řečice\, Pelhřimov\n💬 Transport pacienta na žádost ZZ
  S.\n\n🚒 CAS (CHS Pelhřimov)\n🚒 CAS (Červená Řečice)
 END:VEVENT
+BEGIN:VEVENT
+UID:423572061
+DTSTART:20261210T164734Z
+DTEND:20261210T174734Z
+DTSTAMP:20261210T164734Z
+SUMMARY:🛠️ otevření bytu/auta - Pelhřimov
+LOCATION:Boženy Němcové\, Pelhřimov
+GEO:49.434126;15.212029
+URL:geo:49.434126,15.212029
+DESCRIPTION:📍 Boženy Němcové\, Pelhřimov\n💬 Otevření bytu.\n\n🚒 CAS (CHS Pe
+ lhřimov)
+END:VEVENT
 END:VCALENDAR
