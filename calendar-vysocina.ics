@@ -5,17 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423417061
-DTSTART:20261208T124002Z
-DTEND:20261208T134002Z
-DTSTAMP:20261208T124002Z
-SUMMARY:🛠️ otevření bytu/auta - Jihlava
-LOCATION:Dvořákova\, Jihlava
-GEO:49.395491;15.584946
-URL:geo:49.395491,15.584946
-DESCRIPTION:📍 Dvořákova\, Jihlava\n💬 Otevření bytu.\n\n🚒 CAS (CHS Jihlava)
-END:VEVENT
-BEGIN:VEVENT
 UID:423419061
 DTSTART:20261208T130515Z
 DTEND:20261208T140515Z
@@ -671,7 +660,8 @@ LOCATION:Jihlava
 GEO:49.462868;15.580827
 URL:geo:49.462868,15.580827
 DESCRIPTION:📍 Antonínův Důl\, Jihlava\n💬 DN 3 OA a NA. Bez zranění. Zajiště
- ní místa nehody. Úklid komunikace.
+ ní místa nehody. Úklid komunikace.\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihl
+ ava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423518061
@@ -709,7 +699,7 @@ LOCATION:Havlíčkův Brod
 GEO:49.588779;15.613522
 URL:geo:49.588779,15.613522
 DESCRIPTION:📍 Herlify\, Havlíčkův Brod\n💬 DN 1 OA\, bez zranění. Zajištění 
- místa nehody\,
+ místa nehody\,\n\n🚒 CAS (CHS Havlíčkův Brod)
 END:VEVENT
 BEGIN:VEVENT
 UID:423521061
@@ -721,6 +711,7 @@ LOCATION:Jihlava
 GEO:49.378564;15.580446
 URL:geo:49.378564,15.580446
 DESCRIPTION:💬 DN 2 OA a dodávky\, 2 zraněné osoby.. Zajištění místa nehody.
+ \n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423526061
@@ -848,11 +839,13 @@ UID:423552061
 DTSTART:20261210T114653Z
 DTEND:20261210T124653Z
 DTSTAMP:20261210T114653Z
-SUMMARY:🚗 bez zranění - Pacov
+SUMMARY:🚗 dopravní nehoda - Pacov
 LOCATION:Pacov
 GEO:49.491211;15.019849
 URL:geo:49.491211,15.019849
-DESCRIPTION:📍 Roučkovice\, Pacov\, Pelhřimov\n\n🚒 CAS (HS Pacov)
+DESCRIPTION:📍 Roučkovice\, Pacov\, Pelhřimov\n💬 DN 1 OA po nárazu do stromu
+  s 1 zraněnou osobou. Protipožární opatření a zajištění místa nehody.\n\n🚒
+  CAS (HS Pacov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423553061
@@ -863,7 +856,8 @@ SUMMARY:🚗 úklid místa - Měřín
 LOCATION:Měřín
 GEO:49.402646;15.847739
 URL:geo:49.402646,15.847739
-DESCRIPTION:📍 Měřín\, Žďár nad Sázavou\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS J
- ihlava)
+DESCRIPTION:📍 Měřín\, Žďár nad Sázavou\n💬 DN 3 OA\, 2 zraněné osoby\, Zajšt
+ ění místa události\, protipožární opatření.\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA 
+ (CHS Jihlava)
 END:VEVENT
 END:VCALENDAR
