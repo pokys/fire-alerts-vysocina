@@ -245,7 +245,7 @@ LOCATION:Zlátenka
 GEO:49.421080;15.054728
 URL:geo:49.421080,15.054728
 DESCRIPTION:📍 Zlátenka\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (HS Pacov
- )
+ )\n🚒 pila řetězová (HS Pacov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423514061
@@ -269,6 +269,7 @@ LOCATION:Obrataň
 GEO:49.428021;14.927084
 URL:geo:49.428021,14.927084
 DESCRIPTION:📍 Obrataň\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (HS Pacov)
+ \n🚒 pila řetězová (HS Pacov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423516061
@@ -279,7 +280,19 @@ SUMMARY:🛠️ ostatní - Počátky
 LOCATION:Počátky
 GEO:49.274832;15.238957
 URL:geo:49.274832,15.238957
-DESCRIPTION:📍 Počátky\, Pelhřimov\n\n🚒 CAS (HS Kamenice nad Lipou)\n🚒 CAS (
- Počátky)
+DESCRIPTION:📍 Počátky\, Pelhřimov\n💬 Vytažení zapadlého NA.\n\n🚒 CAS (HS Ka
+ menice nad Lipou)\n🚒 CAS (Počátky)
+END:VEVENT
+BEGIN:VEVENT
+UID:423518061
+DTSTART:20261210T063229Z
+DTEND:20261210T073229Z
+DTSTAMP:20261210T063229Z
+SUMMARY:🛠️ strom - Častrov
+LOCATION:Častrov
+GEO:49.315562;15.125404
+URL:geo:49.315562,15.125404
+DESCRIPTION:📍 Pelec\, Častrov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (H
+ S Kamenice nad Lipou)
 END:VEVENT
 END:VCALENDAR
