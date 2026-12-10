@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423393061
-DTSTART:20261208T071832Z
-DTEND:20261208T081832Z
-DTSTAMP:20261208T071832Z
-SUMMARY:🚑 transport pacienta - Černovice
-LOCATION:Tyršova\, Černovice
-GEO:49.372144;14.969725
-URL:geo:49.372144,14.969725
-DESCRIPTION:📍 Tyršova\, Černovice\, Pelhřimov\n💬 Transport pacienta na žádo
- st ZZS.\n\n🚒 CAS (HS Pacov)\n🚒 DA (Černovice)\n🚒 CAS (Černovice)
-END:VEVENT
-BEGIN:VEVENT
 UID:423394061
 DTSTART:20261208T083243Z
 DTEND:20261208T093243Z
@@ -596,8 +584,7 @@ SUMMARY:🛠️ strom - Černovice
 LOCATION:Černovice
 GEO:49.387750;14.979324
 URL:geo:49.387750,14.979324
-DESCRIPTION:📍 Vackov\, Černovice\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS
-  (Černovice)
+DESCRIPTION:📍 Vackov\, Černovice\, Pelhřimov\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423501061
@@ -608,7 +595,7 @@ SUMMARY:🛠️ strom - Pacov
 LOCATION:Pacov
 GEO:49.479533;14.979210
 URL:geo:49.479533,14.979210
-DESCRIPTION:📍 Pacov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (HS Pacov)
+DESCRIPTION:📍 Pacov\, Pelhřimov\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423502061
@@ -619,8 +606,7 @@ SUMMARY:🛠️ strom - Žirovnice
 LOCATION:Žirovnice
 GEO:49.255597;15.145486
 URL:geo:49.255597,15.145486
-DESCRIPTION:📍 Litkovice\, Žirovnice\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 
- CAS (Žirovnice)
+DESCRIPTION:📍 Litkovice\, Žirovnice\, Pelhřimov\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423503061
@@ -632,7 +618,7 @@ LOCATION:Herálec
 GEO:49.547442;15.401035
 URL:geo:49.547442,15.401035
 DESCRIPTION:📍 Zdislavice\, Herálec\, Havlíčkův Brod\n💬 Vytažení zapadlého N
- A.\n\n🚒 CAS (HS Humpolec)
+ A.
 END:VEVENT
 BEGIN:VEVENT
 UID:423505061
@@ -644,8 +630,7 @@ LOCATION:Dalečín
 GEO:49.594001;16.263353
 URL:geo:49.594001,16.263353
 DESCRIPTION:📍 Veselí\, Dalečín\, Žďár nad Sázavou\n💬 DN 1 OA bez zranění. V
- ytažení OA z příkopu.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)\n🚒 VYA (CHS Ž
- ďár nad Sázavou)
+ ytažení OA z příkopu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423506061
@@ -656,9 +641,7 @@ SUMMARY:🛠️ strom - Humpolec
 LOCATION:Jihlavská\, Humpolec
 GEO:49.529905;15.369024
 URL:geo:49.529905,15.369024
-DESCRIPTION:📍 Jihlavská\, Humpolec\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 C
- AS (Humpolec)\n🚒 CAS (Humpolec)\n🚒 CAS (HS Humpolec)\n🚒 pila řetězová (HS 
- Humpolec)
+DESCRIPTION:📍 Jihlavská\, Humpolec\, Pelhřimov\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423507061
@@ -669,8 +652,7 @@ SUMMARY:🛠️ strom - Batelov
 LOCATION:Batelov
 GEO:49.294120;15.339155
 URL:geo:49.294120,15.339155
-DESCRIPTION:📍 Nová Ves\, Batelov\, Jihlava\n💬 Odstranění stromu.\n\n🚒 CAS (
- Horní Cerekev)
+DESCRIPTION:📍 Nová Ves\, Batelov\, Jihlava\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423508061
