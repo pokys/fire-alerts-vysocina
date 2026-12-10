@@ -821,8 +821,8 @@ SUMMARY:🚗 dopravní nehoda - Markvartice
 LOCATION:Markvartice
 GEO:49.199386;15.766467
 URL:geo:49.199386,15.766467
-DESCRIPTION:📍 Markvartice\, Třebíč\n💬 DN 3 OA se 2 zraněnými osobami. Proti
- požární opatření a zajištění místa nehody.\n\n🚒 CAS (CHS Třebíč) ×2
+DESCRIPTION:📍 Markvartice\, Třebíč\n💬 DN 3 OA s 1 zraněnou osobou. Protipož
+ ární opatření a zajištění místa nehody.\n\n🚒 CAS (CHS Třebíč) ×2
 END:VEVENT
 BEGIN:VEVENT
 UID:423565061
@@ -833,7 +833,8 @@ SUMMARY:🛠️ ostatní - Jihlava
 LOCATION:Masarykovo náměstí\, Jihlava
 GEO:49.395932;15.591289
 URL:geo:49.395932,15.591289
-DESCRIPTION:📍 Masarykovo náměstí\, Jihlava\n\n🚒 AŽ (CHS Jihlava)
+DESCRIPTION:📍 Masarykovo náměstí\, Jihlava\n💬 Odstranění ledu ze střechy.\n
+ \n🚒 AŽ (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423570061
