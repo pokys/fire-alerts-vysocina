@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423419061
-DTSTART:20261208T130515Z
-DTEND:20261208T140515Z
-DTSTAMP:20261208T130515Z
-SUMMARY:🚑 spolupráce ZZS - Počátky
-LOCATION:Sídliště\, Počátky
-GEO:49.264360;15.236397
-URL:geo:49.264360,15.236397
-DESCRIPTION:📍 Sídliště\, Počátky\, Pelhřimov\n💬 Spolupráce se složkami IZS.
- \n\n🚒 CAS (HS Kamenice nad Lipou)\n🚒 CAS (Počátky)
-END:VEVENT
-BEGIN:VEVENT
-UID:423421061
-DTSTART:20261208T130722Z
-DTEND:20261208T140722Z
-DTSTAMP:20261208T130722Z
-SUMMARY:☣️ olej/PHM - Košetice
-LOCATION:5. května\, Košetice
-GEO:49.558252;15.116219
-URL:geo:49.558252,15.116219
-DESCRIPTION:📍 5. května\, Košetice\, Pelhřimov\n💬 Únik oleje na pozemní kom
- unikaci.\n\n🚒 CAS (CHS Pelhřimov)\n🚒 automobilový nosič kontejnerů (CHS Pe
- lhřimov)\n🚒 kontejner technický (CHS Pelhřimov)\n🚒 CAS (Košetice)
-END:VEVENT
-BEGIN:VEVENT
 UID:423430061
 DTSTART:20261208T150314Z
 DTEND:20261208T160314Z
@@ -781,10 +756,11 @@ SUMMARY:🔥 budova - Podmoklany
 LOCATION:Podmoklany
 GEO:49.721607;15.770171
 URL:geo:49.721607,15.770171
-DESCRIPTION:📍 Podmoklany\, Havlíčkův Brod\n\n🚒 CAS (HS Chotěboř)\n🚒 CAS (HS
-  Chotěboř)\n🚒 DA (Libice nad Doubravou)\n🚒 CAS (Libice nad Doubravou)\n🚒 V
- EA (Podmoklany)\n🚒 CAS (Ždírec nad Doubravou)\n🚒 vyšetřovací automobil (ÚO
-  Havlíčkův Brod)
+DESCRIPTION:📍 Podmoklany\, Havlíčkův Brod\n💬 Požár v kotelně RD. Byla prove
+ dena lokalizace a likvidace požáru.\n\n🚒 CAS (HS Chotěboř)\n🚒 CAS (HS Chot
+ ěboř)\n🚒 DA (Libice nad Doubravou)\n🚒 CAS (Libice nad Doubravou)\n🚒 VEA (P
+ odmoklany)\n🚒 CAS (Ždírec nad Doubravou)\n🚒 vyšetřovací automobil (ÚO Havl
+ íčkův Brod)
 END:VEVENT
 BEGIN:VEVENT
 UID:423542061
@@ -807,8 +783,8 @@ SUMMARY:🛠️ strom - Štoky
 LOCATION:Štoky
 GEO:49.505459;15.562324
 URL:geo:49.505459,15.562324
-DESCRIPTION:📍 Štoky\, Havlíčkův Brod\n\n🚒 CAS (Štoky)\n🚒 AŽ (CHS Havlíčkův 
- Brod)
+DESCRIPTION:📍 Štoky\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS (Štoky)
+ \n🚒 AŽ (CHS Havlíčkův Brod)
 END:VEVENT
 BEGIN:VEVENT
 UID:423547061
@@ -859,5 +835,30 @@ URL:geo:49.402646,15.847739
 DESCRIPTION:📍 Měřín\, Žďár nad Sázavou\n💬 DN 3 OA\, 2 zraněné osoby\, Zajšt
  ění místa události\, protipožární opatření.\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA 
  (CHS Jihlava)
+END:VEVENT
+BEGIN:VEVENT
+UID:423559061
+DTSTART:20261210T125633Z
+DTEND:20261210T135633Z
+DTSTAMP:20261210T125633Z
+SUMMARY:🛠️ ostatní - Nové Město na Moravě
+LOCATION:Palackého náměstí\, Nové Město na Moravě
+GEO:49.559945;16.073404
+URL:geo:49.559945,16.073404
+DESCRIPTION:📍 Palackého náměstí\, Nové Město na Moravě\, Žďár nad Sázavou\n
+ \n🚒 CAS (CHS Žďár nad Sázavou)\n🚒 automobilová plošina nad 30 m (CHS Žďár 
+ nad Sázavou)
+END:VEVENT
+BEGIN:VEVENT
+UID:423560061
+DTSTART:20261210T130416Z
+DTEND:20261210T140416Z
+DTSTAMP:20261210T130416Z
+SUMMARY:🛠️ ostatní - Moravské Budějovice
+LOCATION:Miličova\, Moravské Budějovice
+GEO:49.047912;15.806876
+URL:geo:49.047912,15.806876
+DESCRIPTION:📍 Miličova\, Moravské Budějovice\, Třebíč\n\n🚒 CAS (Moravské Bu
+ dějovice)
 END:VEVENT
 END:VCALENDAR

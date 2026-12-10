@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Pelhřimov
 BEGIN:VEVENT
-UID:423419061
-DTSTART:20261208T130515Z
-DTEND:20261208T140515Z
-DTSTAMP:20261208T130515Z
-SUMMARY:🚑 spolupráce ZZS - Počátky
-LOCATION:Sídliště\, Počátky
-GEO:49.264360;15.236397
-URL:geo:49.264360,15.236397
-DESCRIPTION:📍 Sídliště\, Počátky\, Pelhřimov\n💬 Spolupráce se složkami IZS.
- \n\n🚒 CAS (HS Kamenice nad Lipou)\n🚒 CAS (Počátky)
-END:VEVENT
-BEGIN:VEVENT
-UID:423421061
-DTSTART:20261208T130722Z
-DTEND:20261208T140722Z
-DTSTAMP:20261208T130722Z
-SUMMARY:☣️ olej/PHM - Košetice
-LOCATION:5. května\, Košetice
-GEO:49.558252;15.116219
-URL:geo:49.558252,15.116219
-DESCRIPTION:📍 5. května\, Košetice\, Pelhřimov\n💬 Únik oleje na pozemní kom
- unikaci.\n\n🚒 CAS (CHS Pelhřimov)\n🚒 automobilový nosič kontejnerů (CHS Pe
- lhřimov)\n🚒 kontejner technický (CHS Pelhřimov)\n🚒 CAS (Košetice)
-END:VEVENT
-BEGIN:VEVENT
 UID:423434061
 DTSTART:20261208T161116Z
 DTEND:20261208T171116Z
