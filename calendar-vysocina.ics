@@ -5,30 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423410061
-DTSTART:20261208T110229Z
-DTEND:20261208T120229Z
-DTSTAMP:20261208T110229Z
-SUMMARY:🚑 otevření/asistence - Velké Meziříčí
-LOCATION:Karlov\, Velké Meziříčí
-GEO:49.349762;16.024477
-URL:geo:49.349762,16.024477
-DESCRIPTION:📍 Karlov\, Velké Meziříčí\, Žďár nad Sázavou\n💬 Otevření bytu.\
- n\n🚒 RZA (HS Velké Meziříčí)
-END:VEVENT
-BEGIN:VEVENT
-UID:423411061
-DTSTART:20261208T111357Z
-DTEND:20261208T121357Z
-DTSTAMP:20261208T111357Z
-SUMMARY:🛠️ otevření bytu/auta - Třebíč
-LOCATION:Arbesova\, Třebíč
-GEO:49.208985;15.875593
-URL:geo:49.208985,15.875593
-DESCRIPTION:📍 Arbesova\, Horka-Domky\, Třebíč\n💬 Otevření rodinného domu.\n
- \n🚒 CAS (CHS Třebíč)
-END:VEVENT
-BEGIN:VEVENT
 UID:423417061
 DTSTART:20261208T124002Z
 DTEND:20261208T134002Z
@@ -830,8 +806,8 @@ SUMMARY:🛠️ ostatní - Sněžné
 LOCATION:Sněžné
 GEO:49.664452;16.106466
 URL:geo:49.664452,16.106466
-DESCRIPTION:📍 Podlesí\, Sněžné\, Žďár nad Sázavou\n\n🚒 CAS (CHS Žďár nad Sá
- zavou)
+DESCRIPTION:📍 Podlesí\, Sněžné\, Žďár nad Sázavou\n💬 Asistence PČR.\n\n🚒 CA
+ S (CHS Žďár nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423545061
@@ -842,7 +818,8 @@ SUMMARY:🛠️ strom - Štoky
 LOCATION:Štoky
 GEO:49.505459;15.562324
 URL:geo:49.505459,15.562324
-DESCRIPTION:📍 Štoky\, Havlíčkův Brod\n\n🚒 CAS (Štoky)
+DESCRIPTION:📍 Štoky\, Havlíčkův Brod\n\n🚒 CAS (Štoky)\n🚒 AŽ (CHS Havlíčkův 
+ Brod)
 END:VEVENT
 BEGIN:VEVENT
 UID:423547061
