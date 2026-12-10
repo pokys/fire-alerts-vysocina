@@ -830,6 +830,18 @@ SUMMARY:🚑 otevření/asistence - Daňkovice
 LOCATION:Daňkovice
 GEO:49.654481;16.146427
 URL:geo:49.654481,16.146427
-DESCRIPTION:📍 Daňkovice\, Žďár nad Sázavou\n\n🚒 CAS (CHS Žďár nad Sázavou)
+DESCRIPTION:📍 Daňkovice\, Žďár nad Sázavou\n💬 Otevření bytu.\n\n🚒 CAS (CHS 
+ Žďár nad Sázavou)
+END:VEVENT
+BEGIN:VEVENT
+UID:423549061
+DTSTART:20261210T112138Z
+DTEND:20261210T122138Z
+DTSTAMP:20261210T112138Z
+SUMMARY:🛠️ strom - Krucemburk
+LOCATION:Krucemburk
+GEO:49.690068;15.864004
+URL:geo:49.690068,15.864004
+DESCRIPTION:📍 Krucemburk\, Havlíčkův Brod\n\n🚒 CAS (Krucemburk)
 END:VEVENT
 END:VCALENDAR
