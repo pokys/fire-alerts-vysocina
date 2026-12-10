@@ -774,7 +774,7 @@ UID:423519061
 DTSTART:20261210T064724Z
 DTEND:20261210T074724Z
 DTSTAMP:20261210T064724Z
-SUMMARY:🔥 Havlíčkův Brod
+SUMMARY:🔥 budova - Havlíčkův Brod
 LOCATION:Žižkov II\, Havlíčkův Brod
 GEO:49.609615;15.593611
 URL:geo:49.609615,15.593611
@@ -804,8 +804,8 @@ SUMMARY:🚗 se zraněním - Jihlava
 LOCATION:Jihlava
 GEO:49.378564;15.580446
 URL:geo:49.378564,15.580446
-DESCRIPTION:💬 DN 2 OA a dodávky\, se zraněním.. Zajištění místa nehody.\n\n
- 🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihlava)
+DESCRIPTION:💬 DN 2 OA a dodávky\, 2 zraněné osoby.. Zajištění místa nehody.
+ \n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423526061
@@ -827,7 +827,8 @@ SUMMARY:🛠️ ostatní - Jihlava
 LOCATION:Znojemská\, Jihlava
 GEO:49.393837;15.591611
 URL:geo:49.393837,15.591611
-DESCRIPTION:📍 Znojemská\, Jihlava\n\n🚒 AŽ (CHS Jihlava)
+DESCRIPTION:📍 Znojemská\, Jihlava\n💬 Odstranění padajících ledů ze střechy 
+ domu.\n\n🚒 AŽ (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423534061
@@ -850,6 +851,18 @@ SUMMARY:🚑 otevření/asistence - Třešť
 LOCATION:Barvířská\, Třešť
 GEO:49.290479;15.481281
 URL:geo:49.290479,15.481281
-DESCRIPTION:📍 Barvířská\, Třešť\, Jihlava\n\n🚒 CAS (HS Třešť)
+DESCRIPTION:📍 Barvířská\, Třešť\, Jihlava\n💬 Otevření bytu.\n\n🚒 CAS (HS Tř
+ ešť)
+END:VEVENT
+BEGIN:VEVENT
+UID:423536061
+DTSTART:20261210T090655Z
+DTEND:20261210T100655Z
+DTSTAMP:20261210T090655Z
+SUMMARY:🛠️ otevření bytu/auta - Třešť
+LOCATION:Selská\, Třešť
+GEO:49.289563;15.485997
+URL:geo:49.289563,15.485997
+DESCRIPTION:📍 Selská\, Třešť\, Jihlava\n\n🚒 CAS (HS Třešť)
 END:VEVENT
 END:VCALENDAR
