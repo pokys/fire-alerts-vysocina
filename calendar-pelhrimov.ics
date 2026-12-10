@@ -252,12 +252,12 @@ UID:423514061
 DTSTART:20261210T042805Z
 DTEND:20261210T052805Z
 DTSTAMP:20261210T042805Z
-SUMMARY:🛠️ strom - Kamenice nad Lipou
-LOCATION:Kamenice nad Lipou
-GEO:49.332825;15.098703
-URL:geo:49.332825,15.098703
-DESCRIPTION:📍 Pravíkov\, Kamenice nad Lipou\, Pelhřimov\n💬 Odstranění strom
- u.\n\n🚒 CAS (HS Kamenice nad Lipou)
+SUMMARY:🛠️ strom - Střítež
+LOCATION:Střítež
+GEO:49.342410;15.128606
+URL:geo:49.342410,15.128606
+DESCRIPTION:📍 Střítež\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (HS Kameni
+ ce nad Lipou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423515061
