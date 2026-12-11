@@ -883,7 +883,18 @@ SUMMARY:🛠️ strom - Ledeč nad Sázavou
 LOCATION:Podolí\, Ledeč nad Sázavou
 GEO:49.698350;15.265660
 URL:geo:49.698350,15.265660
-DESCRIPTION:📍 Podolí\, Ledeč nad Sázavou\, Havlíčkův Brod\n\n🚒 CAS (HS Lede
- č nad Sázavou)
+DESCRIPTION:📍 Podolí\, Ledeč nad Sázavou\, Havlíčkův Brod\n💬 Odstranění str
+ omu.\n\n🚒 CAS (HS Ledeč nad Sázavou)
+END:VEVENT
+BEGIN:VEVENT
+UID:423592061
+DTSTART:20261211T051959Z
+DTEND:20261211T061959Z
+DTSTAMP:20261211T051959Z
+SUMMARY:🛠️ strom - Jedlá
+LOCATION:Jedlá
+GEO:49.737006;15.240781
+URL:geo:49.737006,15.240781
+DESCRIPTION:📍 Jedlá\, Havlíčkův Brod\n\n🚒 CAS (HS Ledeč nad Sázavou)
 END:VEVENT
 END:VCALENDAR
