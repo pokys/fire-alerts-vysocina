@@ -99,8 +99,7 @@ SUMMARY:🚑 spolupráce ZZS - Myslibořice
 LOCATION:Myslibořice
 GEO:49.105185;15.981640
 URL:geo:49.105185,15.981640
-DESCRIPTION:📍 Myslibořice\, Třebíč\n💬 Spolupráce se ZZS.\n\n🚒 CAS (HS Hroto
- vice)
+DESCRIPTION:📍 Myslibořice\, Třebíč\n💬 Spolupráce se ZZS.
 END:VEVENT
 BEGIN:VEVENT
 UID:423481061
@@ -113,7 +112,7 @@ GEO:49.427438;14.927590
 URL:geo:49.427438,14.927590
 DESCRIPTION:📍 Obrataň\, Pelhřimov\n💬 DN kamionu mimo vozovku\, bez zranění.
   Zabezpečení havarovaného vozidla proti požáru a proti úniku provozních ka
- palin.\n\n🚒 CAS (HS Pacov)
+ palin.
 END:VEVENT
 BEGIN:VEVENT
 UID:423483061
@@ -125,8 +124,7 @@ LOCATION:Ždírec nad Doubravou
 GEO:49.735766;15.822121
 URL:geo:49.735766,15.822121
 DESCRIPTION:📍 Údavy\, Ždírec nad Doubravou\, Havlíčkův Brod\n💬 DN OA a NA\,
-  bez zranění\, bez úniku provozních kapalin.\n\n🚒 CAS (HS Chotěboř)\n🚒 CAS
-  (Ždírec nad Doubravou)
+  bez zranění\, bez úniku provozních kapalin.
 END:VEVENT
 BEGIN:VEVENT
 UID:423486061
@@ -137,8 +135,7 @@ SUMMARY:🛠️ otevření bytu/auta - Velká Bíteš
 LOCATION:Tyršova\, Velká Bíteš
 GEO:49.291346;16.222613
 URL:geo:49.291346,16.222613
-DESCRIPTION:📍 Tyršova\, Velká Bíteš\, Žďár nad Sázavou\n💬 Otevření bytu.\n\
- n🚒 CAS (HS Velká Bíteš)
+DESCRIPTION:📍 Tyršova\, Velká Bíteš\, Žďár nad Sázavou\n💬 Otevření bytu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423487061
@@ -150,7 +147,7 @@ LOCATION:Humpolec
 GEO:49.524625;15.375757
 URL:geo:49.524625,15.375757
 DESCRIPTION:📍 Humpolec\, Pelhřimov\n💬 DN 1 OA\, bez zranění. Zabezpečení mí
- sta DN.\n\n🚒 CAS (HS Humpolec)\n🚒 RZA (HS Humpolec)
+ sta DN.
 END:VEVENT
 BEGIN:VEVENT
 UID:423488061
@@ -162,8 +159,7 @@ LOCATION:Prosetín
 GEO:49.530381;16.370875
 URL:geo:49.530381,16.370875
 DESCRIPTION:📍 Brťoví\, Prosetín\, Žďár nad Sázavou\n💬 OA mimo komunikaci\, 
- bez zranění\, bez úniku provozních kapalin.Zabezpečení místa DN.\n\n🚒 CAS 
- (HS Bystřice nad Pernštejnem)
+ bez zranění\, bez úniku provozních kapalin.Zabezpečení místa DN.
 END:VEVENT
 BEGIN:VEVENT
 UID:423489061
@@ -174,8 +170,7 @@ SUMMARY:🛠️ strom - Košetice
 LOCATION:Košetice
 GEO:49.551103;15.139559
 URL:geo:49.551103,15.139559
-DESCRIPTION:📍 Košetice\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Košetice
- )\n🚒 pila řetězová (Košetice)
+DESCRIPTION:📍 Košetice\, Pelhřimov\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423490061
@@ -186,8 +181,7 @@ SUMMARY:🛠️ strom - Nový Rychnov
 LOCATION:Nový Rychnov
 GEO:49.399980;15.320116
 URL:geo:49.399980,15.320116
-DESCRIPTION:📍 Sázava\, Nový Rychnov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 
- DA (Nový Rychnov)\n🚒 pila řetězová (Nový Rychnov)
+DESCRIPTION:📍 Sázava\, Nový Rychnov\, Pelhřimov\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423491061
@@ -199,7 +193,7 @@ LOCATION:Na Výsluní\, Velké Meziříčí
 GEO:49.353318;16.024331
 URL:geo:49.353318,16.024331
 DESCRIPTION:📍 Na Výsluní\, Velké Meziříčí\, Žďár nad Sázavou\n💬 Měření konc
- entrací.\n\n🚒 CAS (HS Velké Meziříčí)\n🚒 RZA (HS Velké Meziříčí)
+ entrací.
 END:VEVENT
 BEGIN:VEVENT
 UID:423492061
@@ -210,8 +204,7 @@ SUMMARY:🛠️ otevření bytu/auta - Kamenice nad Lipou
 LOCATION:Tyršova\, Kamenice nad Lipou
 GEO:49.300295;15.074216
 URL:geo:49.300295,15.074216
-DESCRIPTION:📍 Tyršova\, Kamenice nad Lipou\, Pelhřimov\n💬 Otevření bytu.\n\
- n🚒 CAS (HS Kamenice nad Lipou)
+DESCRIPTION:📍 Tyršova\, Kamenice nad Lipou\, Pelhřimov\n💬 Otevření bytu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423493061
@@ -222,8 +215,7 @@ SUMMARY:🛠️ strom - Horní Paseka
 LOCATION:Horní Paseka
 GEO:49.612678;15.285502
 URL:geo:49.612678,15.285502
-DESCRIPTION:📍 Horní Paseka\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS 
- (HS Ledeč nad Sázavou)
+DESCRIPTION:📍 Horní Paseka\, Havlíčkův Brod\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423494061
@@ -234,8 +226,7 @@ SUMMARY:🚑 záchrana na vodě - Pacov
 LOCATION:Pacov
 GEO:49.473715;15.002496
 URL:geo:49.473715,15.002496
-DESCRIPTION:📍 Pacov\, Pelhřimov\n💬 Záchrana tonoucího psa.\n\n🚒 CAS (HS Pac
- ov)
+DESCRIPTION:📍 Pacov\, Pelhřimov\n💬 Záchrana tonoucího psa.
 END:VEVENT
 BEGIN:VEVENT
 UID:423496061
@@ -247,7 +238,7 @@ LOCATION:Kamenice nad Lipou
 GEO:49.340280;15.124167
 URL:geo:49.340280,15.124167
 DESCRIPTION:📍 Pravíkov\, Kamenice nad Lipou\, Pelhřimov\n💬 Odstranění strom
- u.\n\n🚒 CAS (HS Kamenice nad Lipou)
+ u.
 END:VEVENT
 BEGIN:VEVENT
 UID:423498061
@@ -258,8 +249,7 @@ SUMMARY:🚗 úklid místa - Vídeň
 LOCATION:Vídeň
 GEO:49.383728;16.023534
 URL:geo:49.383728,16.023534
-DESCRIPTION:📍 Vídeň\, Žďár nad Sázavou\n💬 DN dodávky bez zranění.\n\n🚒 CAS 
- (HS Velké Meziříčí)\n🚒 RZA (HS Velké Meziříčí)
+DESCRIPTION:📍 Vídeň\, Žďár nad Sázavou\n💬 DN dodávky bez zranění.
 END:VEVENT
 BEGIN:VEVENT
 UID:423499061
@@ -271,7 +261,6 @@ LOCATION:Jihlava
 GEO:49.458131;15.603322
 URL:geo:49.458131,15.603322
 DESCRIPTION:📍 Červený Kříž\, Jihlava\n💬 Vyproštění NA hrozícího převrácením
- \n\n🚒 CAS (CHS Jihlava)\n🚒 RZA (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423500061
@@ -282,8 +271,7 @@ SUMMARY:🛠️ strom - Černovice
 LOCATION:Černovice
 GEO:49.387750;14.979324
 URL:geo:49.387750,14.979324
-DESCRIPTION:📍 Vackov\, Černovice\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS
-  (Černovice)\n🚒 pila řetězová (Černovice)
+DESCRIPTION:📍 Vackov\, Černovice\, Pelhřimov\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423501061
@@ -898,7 +886,7 @@ LOCATION:Jedlá
 GEO:49.737755;15.238537
 URL:geo:49.737755,15.238537
 DESCRIPTION:📍 Jedlá\, Havlíčkův Brod\n💬 Náraz OA do spadlého stromu.\n\n🚒 C
- AS (HS Ledeč nad Sázavou)
+ AS (HS Ledeč nad Sázavou)\n🚒 pila řetězová (HS Ledeč nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423593061
@@ -994,7 +982,7 @@ LOCATION:Kouty
 GEO:49.651918;15.288349
 URL:geo:49.651918,15.288349
 DESCRIPTION:📍 Kouty\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS (HS Led
- eč nad Sázavou)
+ eč nad Sázavou)\n🚒 pila řetězová (HS Ledeč nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423601061
@@ -1099,7 +1087,7 @@ LOCATION:Pelhřimov
 GEO:49.468803;15.185068
 URL:geo:49.468803,15.185068
 DESCRIPTION:📍 Hodějovice\, Pelhřimov\n💬 Náraz NA do spadlého stromu\, bez z
- ranění.\n\n🚒 CAS (CHS Pelhřimov)
+ ranění.\n\n🚒 CAS (CHS Pelhřimov)\n🚒 pila řetězová (CHS Pelhřimov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423610061
