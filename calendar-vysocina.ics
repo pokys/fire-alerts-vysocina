@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423458061
-DTSTART:20261209T090729Z
-DTEND:20261209T100729Z
-DTSTAMP:20261209T090729Z
-SUMMARY:🚗 bez zranění - Světlá nad Sázavou
-LOCATION:Světlá nad Sázavou
-GEO:49.672939;15.388691
-URL:geo:49.672939,15.388691
-DESCRIPTION:📍 Horní Březinka\, Světlá nad Sázavou\, Havlíčkův Brod\n💬 DN 1 
- OA bez zranění\, zajištění místa nehody proti požáru a úniku provozních ka
- palin.\n\n🚒 CAS (HS Světlá nad Sázavou)
-END:VEVENT
-BEGIN:VEVENT
 UID:423461061
 DTSTART:20261209T092751Z
 DTEND:20261209T102751Z
@@ -1204,7 +1191,8 @@ SUMMARY:🛠️ otevření bytu/auta - Hrotovice
 LOCATION:Sokolská\, Hrotovice
 GEO:49.105623;16.060749
 URL:geo:49.105623,16.060749
-DESCRIPTION:📍 Sokolská\, Hrotovice\, Třebíč\n\n🚒 CAS (HS Hrotovice)
+DESCRIPTION:📍 Sokolská\, Hrotovice\, Třebíč\n💬 Otevření bytu.\n\n🚒 CAS (HS 
+ Hrotovice)
 END:VEVENT
 BEGIN:VEVENT
 UID:423624061
@@ -1216,5 +1204,17 @@ LOCATION:Chotěboř
 GEO:49.674630;15.686890
 URL:geo:49.674630,15.686890
 DESCRIPTION:📍 Počátky\, Chotěboř\, Havlíčkův Brod\n\n🚒 CAS (HS Chotěboř)
+END:VEVENT
+BEGIN:VEVENT
+UID:423626061
+DTSTART:20261211T083657Z
+DTEND:20261211T093657Z
+DTSTAMP:20261211T083657Z
+SUMMARY:🛠️ ostatní - Třeštice
+LOCATION:Třeštice
+GEO:49.245500;15.453212
+URL:geo:49.245500,15.453212
+DESCRIPTION:📍 Třeštice\, Jihlava\n💬 Pročištění přepadu rybníka.\n\n🚒 DA (Tř
+ eštice)
 END:VEVENT
 END:VCALENDAR
