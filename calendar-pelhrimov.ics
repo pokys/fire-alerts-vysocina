@@ -402,18 +402,18 @@ LOCATION:Nová Cerekev
 GEO:49.435824;15.137863
 URL:geo:49.435824,15.137863
 DESCRIPTION:📍 Stanovice\, Nová Cerekev\, Pelhřimov\n💬 Odstranění stromu.\n\
- n🚒 CAS (HS Pacov)
+ n🚒 CAS (HS Pacov)\n🚒 pila řetězová (HS Pacov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423646061
 DTSTART:20261211T095402Z
 DTEND:20261211T105402Z
 DTSTAMP:20261211T095402Z
-SUMMARY:🔥 Pelhřimov
+SUMMARY:⚠️ planý poplach - Pelhřimov
 LOCATION:Friedova\, Pelhřimov
 GEO:49.427880;15.219137
 URL:geo:49.427880,15.219137
-DESCRIPTION:📍 Friedova\, Pelhřimov\n\n🚒 CAS (CHS Pelhřimov)\n🚒 CAS (CHS Pel
- hřimov)
+DESCRIPTION:📍 Friedova\, Pelhřimov\n💬 Planý poplach.\n\n🚒 CAS (CHS Pelhřimo
+ v)\n🚒 CAS (CHS Pelhřimov)
 END:VEVENT
 END:VCALENDAR

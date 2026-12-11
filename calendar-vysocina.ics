@@ -5,30 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hasiči - Vysočina
 BEGIN:VEVENT
-UID:423489061
-DTSTART:20261209T171010Z
-DTEND:20261209T181010Z
-DTSTAMP:20261209T171010Z
-SUMMARY:🛠️ strom - Košetice
-LOCATION:Košetice
-GEO:49.551103;15.139559
-URL:geo:49.551103,15.139559
-DESCRIPTION:📍 Košetice\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Košetice
- )\n🚒 pila řetězová (Košetice)
-END:VEVENT
-BEGIN:VEVENT
-UID:423490061
-DTSTART:20261209T171501Z
-DTEND:20261209T181501Z
-DTSTAMP:20261209T171501Z
-SUMMARY:🛠️ strom - Nový Rychnov
-LOCATION:Nový Rychnov
-GEO:49.399980;15.320116
-URL:geo:49.399980,15.320116
-DESCRIPTION:📍 Sázava\, Nový Rychnov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 
- DA (Nový Rychnov)\n🚒 pila řetězová (Nový Rychnov)
-END:VEVENT
-BEGIN:VEVENT
 UID:423491061
 DTSTART:20261209T171839Z
 DTEND:20261209T181839Z
@@ -424,7 +400,8 @@ SUMMARY:🛠️ otevření bytu/auta - Třešť
 LOCATION:Selská\, Třešť
 GEO:49.289563;15.485997
 URL:geo:49.289563,15.485997
-DESCRIPTION:📍 Selská\, Třešť\, Jihlava\n💬 Otevření bytu.
+DESCRIPTION:📍 Selská\, Třešť\, Jihlava\n💬 Otevření bytu.\n\n🚒 CAS (HS Třešť
+ )
 END:VEVENT
 BEGIN:VEVENT
 UID:423540061
@@ -436,7 +413,10 @@ LOCATION:Podmoklany
 GEO:49.721607;15.770171
 URL:geo:49.721607,15.770171
 DESCRIPTION:📍 Podmoklany\, Havlíčkův Brod\n💬 Požár v kotelně RD. Byla prove
- dena lokalizace a likvidace požáru.
+ dena lokalizace a likvidace požáru.\n\n🚒 CAS (HS Chotěboř)\n🚒 CAS (HS Chot
+ ěboř)\n🚒 DA (Libice nad Doubravou)\n🚒 CAS (Libice nad Doubravou)\n🚒 VEA (P
+ odmoklany)\n🚒 CAS (Ždírec nad Doubravou)\n🚒 vyšetřovací automobil (ÚO Havl
+ íčkův Brod)
 END:VEVENT
 BEGIN:VEVENT
 UID:423542061
@@ -447,7 +427,8 @@ SUMMARY:🛠️ ostatní - Sněžné
 LOCATION:Sněžné
 GEO:49.664452;16.106466
 URL:geo:49.664452,16.106466
-DESCRIPTION:📍 Podlesí\, Sněžné\, Žďár nad Sázavou\n💬 Asistence PČR.
+DESCRIPTION:📍 Podlesí\, Sněžné\, Žďár nad Sázavou\n💬 Asistence PČR.\n\n🚒 CA
+ S (CHS Žďár nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423545061
@@ -458,7 +439,8 @@ SUMMARY:🛠️ strom - Štoky
 LOCATION:Štoky
 GEO:49.505459;15.562324
 URL:geo:49.505459,15.562324
-DESCRIPTION:📍 Štoky\, Havlíčkův Brod\n💬 Odstranění stromu.
+DESCRIPTION:📍 Štoky\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS (Štoky)
+ \n🚒 AŽ (CHS Havlíčkův Brod)
 END:VEVENT
 BEGIN:VEVENT
 UID:423547061
@@ -469,7 +451,8 @@ SUMMARY:🚑 otevření/asistence - Daňkovice
 LOCATION:Daňkovice
 GEO:49.654481;16.146427
 URL:geo:49.654481,16.146427
-DESCRIPTION:📍 Daňkovice\, Žďár nad Sázavou\n💬 Otevření bytu.
+DESCRIPTION:📍 Daňkovice\, Žďár nad Sázavou\n💬 Otevření bytu.\n\n🚒 CAS (CHS 
+ Žďár nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423549061
@@ -480,7 +463,8 @@ SUMMARY:🛠️ strom - Krucemburk
 LOCATION:Krucemburk
 GEO:49.690068;15.864004
 URL:geo:49.690068,15.864004
-DESCRIPTION:📍 Krucemburk\, Havlíčkův Brod\n💬 Odstranění stromu.
+DESCRIPTION:📍 Krucemburk\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS (K
+ rucemburk)
 END:VEVENT
 BEGIN:VEVENT
 UID:423552061
@@ -492,7 +476,8 @@ LOCATION:Pacov
 GEO:49.491211;15.019849
 URL:geo:49.491211,15.019849
 DESCRIPTION:📍 Roučkovice\, Pacov\, Pelhřimov\n💬 DN 1 OA po nárazu do stromu
-  s 1 zraněnou osobou. Protipožární opatření a zajištění místa nehody.
+  s 1 zraněnou osobou. Protipožární opatření a zajištění místa nehody.\n\n🚒
+  CAS (HS Pacov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423553061
@@ -504,7 +489,8 @@ LOCATION:Měřín
 GEO:49.402646;15.847739
 URL:geo:49.402646,15.847739
 DESCRIPTION:📍 Měřín\, Žďár nad Sázavou\n💬 DN 3 OA\, 2 zraněné osoby\, Zajšt
- ění místa události\, protipožární opatření.
+ ění místa události\, protipožární opatření.\n\n🚒 CAS (CHS Jihlava)\n🚒 RZA 
+ (CHS Jihlava)
 END:VEVENT
 BEGIN:VEVENT
 UID:423559061
@@ -516,7 +502,8 @@ LOCATION:Palackého náměstí\, Nové Město na Moravě
 GEO:49.559945;16.073404
 URL:geo:49.559945,16.073404
 DESCRIPTION:📍 Palackého náměstí\, Nové Město na Moravě\, Žďár nad Sázavou\n
- 💬 Odstranění ledu ze střechy školy.
+ 💬 Odstranění ledu ze střechy školy.\n\n🚒 CAS (CHS Žďár nad Sázavou)\n🚒 aut
+ omobilová plošina nad 30 m (CHS Žďár nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423560061
@@ -1010,7 +997,7 @@ LOCATION:Nová Cerekev
 GEO:49.435824;15.137863
 URL:geo:49.435824,15.137863
 DESCRIPTION:📍 Stanovice\, Nová Cerekev\, Pelhřimov\n💬 Odstranění stromu.\n\
- n🚒 CAS (HS Pacov)
+ n🚒 CAS (HS Pacov)\n🚒 pila řetězová (HS Pacov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423617061
@@ -1141,7 +1128,8 @@ SUMMARY:🛠️ strom - Řečice
 LOCATION:Řečice
 GEO:49.518731;16.059986
 URL:geo:49.518731,16.059986
-DESCRIPTION:📍 Řečice\, Žďár nad Sázavou\n\n🚒 TA (Nové Město na Moravě)
+DESCRIPTION:📍 Řečice\, Žďár nad Sázavou\n💬 Odstranění stromu.\n\n🚒 TA (Nové
+  Město na Moravě)
 END:VEVENT
 BEGIN:VEVENT
 UID:423638061
@@ -1164,8 +1152,8 @@ SUMMARY:🛠️ strom - Okrouhlice
 LOCATION:Okrouhlice
 GEO:49.623815;15.531352
 URL:geo:49.623815,15.531352
-DESCRIPTION:📍 Chlístov\, Okrouhlice\, Havlíčkův Brod\n\n🚒 CAS (CHS Havlíčků
- v Brod)
+DESCRIPTION:📍 Chlístov\, Okrouhlice\, Havlíčkův Brod\n💬 Odstranění stromu.\
+ n\n🚒 CAS (CHS Havlíčkův Brod)
 END:VEVENT
 BEGIN:VEVENT
 UID:423641061
@@ -1195,11 +1183,34 @@ UID:423646061
 DTSTART:20261211T095402Z
 DTEND:20261211T105402Z
 DTSTAMP:20261211T095402Z
-SUMMARY:🔥 Pelhřimov
+SUMMARY:⚠️ planý poplach - Pelhřimov
 LOCATION:Friedova\, Pelhřimov
 GEO:49.427880;15.219137
 URL:geo:49.427880,15.219137
-DESCRIPTION:📍 Friedova\, Pelhřimov\n\n🚒 CAS (CHS Pelhřimov)\n🚒 CAS (CHS Pel
- hřimov)
+DESCRIPTION:📍 Friedova\, Pelhřimov\n💬 Planý poplach.\n\n🚒 CAS (CHS Pelhřimo
+ v)\n🚒 CAS (CHS Pelhřimov)
+END:VEVENT
+BEGIN:VEVENT
+UID:423648061
+DTSTART:20261211T095520Z
+DTEND:20261211T105520Z
+DTSTAMP:20261211T095520Z
+SUMMARY:🛠️ strom - Radostín nad Oslavou
+LOCATION:Radostín nad Oslavou
+GEO:49.464894;15.954701
+URL:geo:49.464894,15.954701
+DESCRIPTION:📍 Radostín nad Oslavou\, Žďár nad Sázavou\n💬 Odstranění stromu.
+ \n\n🚒 CAS (Radostín nad Oslavou)
+END:VEVENT
+BEGIN:VEVENT
+UID:423649061
+DTSTART:20261211T100819Z
+DTEND:20261211T110819Z
+DTSTAMP:20261211T100819Z
+SUMMARY:🚑 transport pacienta - Trnava
+LOCATION:Trnava
+GEO:49.254662;15.922099
+URL:geo:49.254662,15.922099
+DESCRIPTION:📍 Trnava\, Třebíč\n\n🚒 CAS (CHS Třebíč)\n🚒 DA (Trnava)
 END:VEVENT
 END:VCALENDAR
