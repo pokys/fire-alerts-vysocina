@@ -38,7 +38,8 @@ SUMMARY:🛠️ strom - Košetice
 LOCATION:Košetice
 GEO:49.551103;15.139559
 URL:geo:49.551103,15.139559
-DESCRIPTION:📍 Košetice\, Pelhřimov\n💬 Odstranění stromu.
+DESCRIPTION:📍 Košetice\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Košetice
+ )\n🚒 pila řetězová (Košetice)
 END:VEVENT
 BEGIN:VEVENT
 UID:423490061
@@ -49,7 +50,8 @@ SUMMARY:🛠️ strom - Nový Rychnov
 LOCATION:Nový Rychnov
 GEO:49.399980;15.320116
 URL:geo:49.399980,15.320116
-DESCRIPTION:📍 Sázava\, Nový Rychnov\, Pelhřimov\n💬 Odstranění stromu.
+DESCRIPTION:📍 Sázava\, Nový Rychnov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 
+ DA (Nový Rychnov)\n🚒 pila řetězová (Nový Rychnov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423492061
@@ -241,7 +243,8 @@ LOCATION:Pacov
 GEO:49.491211;15.019849
 URL:geo:49.491211,15.019849
 DESCRIPTION:📍 Roučkovice\, Pacov\, Pelhřimov\n💬 DN 1 OA po nárazu do stromu
-  s 1 zraněnou osobou. Protipožární opatření a zajištění místa nehody.
+  s 1 zraněnou osobou. Protipožární opatření a zajištění místa nehody.\n\n🚒
+  CAS (HS Pacov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423570061
@@ -351,6 +354,18 @@ SUMMARY:🛠️ strom - Onšov
 LOCATION:Onšov
 GEO:49.575036;15.131395
 URL:geo:49.575036,15.131395
-DESCRIPTION:📍 Onšov\, Pelhřimov\n\n🚒 CAS (Onšov)
+DESCRIPTION:📍 Onšov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Onšov)
+END:VEVENT
+BEGIN:VEVENT
+UID:423607061
+DTSTART:20261211T061619Z
+DTEND:20261211T071619Z
+DTSTAMP:20261211T061619Z
+SUMMARY:🛠️ strom - Senožaty
+LOCATION:Senožaty
+GEO:49.556306;15.175908
+URL:geo:49.556306,15.175908
+DESCRIPTION:📍 Senožaty\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Senožaty
+ )
 END:VEVENT
 END:VCALENDAR

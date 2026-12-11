@@ -13,8 +13,7 @@ SUMMARY:🛠️ otevření bytu/auta - Třebíč
 LOCATION:Vltavínská\, Třebíč
 GEO:49.204991;15.878855
 URL:geo:49.204991,15.878855
-DESCRIPTION:📍 Vltavínská\, Horka-Domky\, Třebíč\n💬 Otevření bytu.\n\n🚒 CAS 
- (CHS Třebíč)
+DESCRIPTION:📍 Vltavínská\, Horka-Domky\, Třebíč\n💬 Otevření bytu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423458061
@@ -27,7 +26,7 @@ GEO:49.672939;15.388691
 URL:geo:49.672939,15.388691
 DESCRIPTION:📍 Horní Březinka\, Světlá nad Sázavou\, Havlíčkův Brod\n💬 DN 1 
  OA bez zranění\, zajištění místa nehody proti požáru a úniku provozních ka
- palin.\n\n🚒 CAS (HS Světlá nad Sázavou)
+ palin.
 END:VEVENT
 BEGIN:VEVENT
 UID:423461061
@@ -38,8 +37,7 @@ SUMMARY:🔥 technologie - Ocmanice
 LOCATION:Ocmanice
 GEO:49.235781;16.116305
 URL:geo:49.235781,16.116305
-DESCRIPTION:📍 Ocmanice\, Třebíč\n💬 Taktické cvičení.\n\n🚒 CAS (HS Náměšť na
- d Oslavou)\n🚒 CAS (HS Velká Bíteš)\n🚒 CAS (Kralice nad Oslavou)
+DESCRIPTION:📍 Ocmanice\, Třebíč\n💬 Taktické cvičení.
 END:VEVENT
 BEGIN:VEVENT
 UID:423463061
@@ -51,7 +49,7 @@ LOCATION:Jívová\, Bystřice nad Pernštejnem
 GEO:49.518043;16.260869
 URL:geo:49.518043,16.260869
 DESCRIPTION:📍 Jívová\, Bystřice nad Pernštejnem\, Žďár nad Sázavou\n💬 Trans
- port pacienta na žádost ZZS.\n\n🚒 CAS (HS Bystřice nad Pernštejnem)
+ port pacienta na žádost ZZS.
 END:VEVENT
 BEGIN:VEVENT
 UID:423471061
@@ -62,8 +60,7 @@ SUMMARY:🚑 transport pacienta - Mastník
 LOCATION:Mastník
 GEO:49.180200;15.826653
 URL:geo:49.180200,15.826653
-DESCRIPTION:📍 Mastník\, Třebíč\n💬 Transport pacienta na žádost ZZS.\n\n🚒 CA
- S (CHS Třebíč)\n🚒 CAS (Stařeč)
+DESCRIPTION:📍 Mastník\, Třebíč\n💬 Transport pacienta na žádost ZZS.
 END:VEVENT
 BEGIN:VEVENT
 UID:423474061
@@ -75,7 +72,7 @@ LOCATION:Slavníč
 GEO:49.514904;15.459100
 URL:geo:49.514904,15.459100
 DESCRIPTION:📍 Slavníč\, Havlíčkův Brod\n💬 Likvidace uniklých provozních kap
- alin z vozovky.\n\n🚒 CAS (HS Humpolec)\n🚒 RZA (HS Humpolec)
+ alin z vozovky.
 END:VEVENT
 BEGIN:VEVENT
 UID:423475061
@@ -88,7 +85,7 @@ GEO:49.515503;15.405993
 URL:geo:49.515503,15.405993
 DESCRIPTION:📍 Kamenice\, Herálec\, Havlíčkův Brod\n💬 DN 1 OA\, 1 zraněná os
  oba. Zabezpečení havarovaného vozidla proti PO a proti úniku provozních ka
- palin.\n\n🚒 CAS (HS Humpolec)\n🚒 RZA (HS Humpolec)
+ palin.
 END:VEVENT
 BEGIN:VEVENT
 UID:423477061
@@ -771,8 +768,7 @@ SUMMARY:🛠️ otevření bytu/auta - Třebíč
 LOCATION:Fr. Hrubína\, Třebíč
 GEO:49.221213;15.880912
 URL:geo:49.221213,15.880912
-DESCRIPTION:📍 Fr. Hrubína\, Nové Dvory\, Třebíč\n💬 Otevření bytu.\n\n🚒 CAS 
- (CHS Třebíč)
+DESCRIPTION:📍 Fr. Hrubína\, Nové Dvory\, Třebíč\n💬 Otevření bytu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423577061
@@ -784,10 +780,7 @@ LOCATION:Pelhřimov
 GEO:49.421746;15.208115
 URL:geo:49.421746,15.208115
 DESCRIPTION:💬 Požár chaty se škodou na majetku 3 500 000Kč\, uchráněné hodn
- oty 300 000Kč. Příčina vzniku požáru je součástí dalšího šetření.\n\n🚒 CAS
-  (CHS Pelhřimov)\n🚒 CAS (CHS Pelhřimov)\n🚒 VEA (CHS Pelhřimov) ×2\n🚒 přetl
- akový ventilátor (CHS Pelhřimov)\n🚒 DA (Rynárec)\n🚒 CAS (Rynárec)\n🚒 CAS (
- Olešná (PE))\n🚒 vyšetřovací automobil (ÚO Pelhřimov)
+ oty 300 000Kč. Příčina vzniku požáru je součástí dalšího šetření.
 END:VEVENT
 BEGIN:VEVENT
 UID:423579061
@@ -798,8 +791,7 @@ SUMMARY:🛠️ strom - Ruda
 LOCATION:Ruda
 GEO:49.320829;16.134197
 URL:geo:49.320829,16.134197
-DESCRIPTION:📍 Ruda\, Žďár nad Sázavou\n💬 Odstranění stromu.\n\n🚒 CAS (HS Ve
- lká Bíteš)
+DESCRIPTION:📍 Ruda\, Žďár nad Sázavou\n💬 Odstranění stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423580061
@@ -810,8 +802,7 @@ SUMMARY:🛠️ otevření bytu/auta - Náměšť nad Oslavou
 LOCATION:Husova\, Náměšť nad Oslavou
 GEO:49.210952;16.146100
 URL:geo:49.210952,16.146100
-DESCRIPTION:📍 Husova\, Náměšť nad Oslavou\, Třebíč\n💬 Otevření bytu.\n\n🚒 C
- AS (HS Náměšť nad Oslavou)
+DESCRIPTION:📍 Husova\, Náměšť nad Oslavou\, Třebíč\n💬 Otevření bytu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423581061
@@ -822,8 +813,7 @@ SUMMARY:🛠️ měření koncentrace - Velké Meziříčí
 LOCATION:Velké Meziříčí
 GEO:49.346608;16.004613
 URL:geo:49.346608,16.004613
-DESCRIPTION:📍 Velké Meziříčí\, Žďár nad Sázavou\n💬 Měření koncentrací.\n\n🚒
-  CAS (HS Velké Meziříčí)
+DESCRIPTION:📍 Velké Meziříčí\, Žďár nad Sázavou\n💬 Měření koncentrací.
 END:VEVENT
 BEGIN:VEVENT
 UID:423584061
@@ -835,9 +825,7 @@ LOCATION:Okříšky
 GEO:49.250817;15.780382
 URL:geo:49.250817,15.780382
 DESCRIPTION:📍 Okříšky\, Třebíč\n💬 Požár přípojného vozidla. Provedena lokal
- izace a likvidace.\n\n🚒 CAS (CHS Třebíč)\n🚒 CAS (CHS Třebíč)\n🚒 CAS (Okříš
- ky) ×2\n🚒 DA (Přibyslavice)\n🚒 CAS (Přibyslavice)\n🚒 CAS (Přibyslavice)\n🚒
-  vyšetřovací automobil (ÚO Třebíč)
+ izace a likvidace.
 END:VEVENT
 BEGIN:VEVENT
 UID:423587061
@@ -848,8 +836,7 @@ SUMMARY:🚑 otevření/asistence - Přibyslav
 LOCATION:Tržiště\, Přibyslav
 GEO:49.578873;15.736416
 URL:geo:49.578873,15.736416
-DESCRIPTION:📍 Tržiště\, Přibyslav\, Havlíčkův Brod\n💬 Otevření bytu.\n\n🚒 C
- AS (HS Polná)\n🚒 CAS (Přibyslav)
+DESCRIPTION:📍 Tržiště\, Přibyslav\, Havlíčkův Brod\n💬 Otevření bytu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423589061
@@ -861,7 +848,7 @@ LOCATION:Herálec
 GEO:49.531019;15.459396
 URL:geo:49.531019,15.459396
 DESCRIPTION:📍 Herálec\, Havlíčkův Brod\n💬 Provedeno zajištění přehřátého ko
- tle na tuhá paliva.\n\n🚒 CAS (CHS Havlíčkův Brod)\n🚒 CAS (Herálec (HB))
+ tle na tuhá paliva.
 END:VEVENT
 BEGIN:VEVENT
 UID:423590061
@@ -872,8 +859,7 @@ SUMMARY:🛠️ strom - Zbinohy
 LOCATION:Zbinohy
 GEO:49.493129;15.473371
 URL:geo:49.493129,15.473371
-DESCRIPTION:📍 Zbinohy\, Jihlava\n💬 Odstranění stromu\n\n🚒 CAS (Větrný Jeník
- ov)
+DESCRIPTION:📍 Zbinohy\, Jihlava\n💬 Odstranění stromu
 END:VEVENT
 BEGIN:VEVENT
 UID:423591061
@@ -885,7 +871,7 @@ LOCATION:Podolí\, Ledeč nad Sázavou
 GEO:49.698350;15.265660
 URL:geo:49.698350,15.265660
 DESCRIPTION:📍 Podolí\, Ledeč nad Sázavou\, Havlíčkův Brod\n💬 Odstranění str
- omu.\n\n🚒 CAS (HS Ledeč nad Sázavou)
+ omu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423592061
@@ -896,8 +882,7 @@ SUMMARY:🚗 bez zranění - Jedlá
 LOCATION:Jedlá
 GEO:49.737755;15.238537
 URL:geo:49.737755,15.238537
-DESCRIPTION:📍 Jedlá\, Havlíčkův Brod\n💬 Náraz OA do spadlého stromu.\n\n🚒 C
- AS (HS Ledeč nad Sázavou)
+DESCRIPTION:📍 Jedlá\, Havlíčkův Brod\n💬 Náraz OA do spadlého stromu.
 END:VEVENT
 BEGIN:VEVENT
 UID:423593061
@@ -980,7 +965,19 @@ LOCATION:Rozsochatec
 GEO:49.690255;15.645986
 URL:geo:49.690255,15.645986
 DESCRIPTION:📍 Rozsochatec\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS (
- HS Chotěboř)
+ HS Chotěboř)\n🚒 pila řetězová (HS Chotěboř)
+END:VEVENT
+BEGIN:VEVENT
+UID:423600061
+DTSTART:20261211T055213Z
+DTEND:20261211T065213Z
+DTSTAMP:20261211T055213Z
+SUMMARY:🛠️ strom - Kouty
+LOCATION:Kouty
+GEO:49.651918;15.288349
+URL:geo:49.651918,15.288349
+DESCRIPTION:📍 Kouty\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS (HS Led
+ eč nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423601061
@@ -991,7 +988,7 @@ SUMMARY:🛠️ strom - Onšov
 LOCATION:Onšov
 GEO:49.575036;15.131395
 URL:geo:49.575036,15.131395
-DESCRIPTION:📍 Onšov\, Pelhřimov\n\n🚒 CAS (Onšov)
+DESCRIPTION:📍 Onšov\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Onšov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423602061
@@ -1013,7 +1010,8 @@ SUMMARY:🛠️ strom - Štoky
 LOCATION:Štoky
 GEO:49.500381;15.545082
 URL:geo:49.500381,15.545082
-DESCRIPTION:📍 Petrovice\, Štoky\, Havlíčkův Brod\n\n🚒 CAS (Větrný Jeníkov)
+DESCRIPTION:📍 Petrovice\, Štoky\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒
+  CAS (Větrný Jeníkov)
 END:VEVENT
 BEGIN:VEVENT
 UID:423604061
@@ -1031,10 +1029,47 @@ UID:423605061
 DTSTART:20261211T060316Z
 DTEND:20261211T070316Z
 DTSTAMP:20261211T060316Z
-SUMMARY:🔥 trafostanice - Trpišovice
+SUMMARY:🔥 venkovní požár - Trpišovice
 LOCATION:Trpišovice
 GEO:49.655956;15.330323
 URL:geo:49.655956,15.330323
-DESCRIPTION:📍 Trpišovice\, Havlíčkův Brod\n\n🚒 CAS (HS Světlá nad Sázavou)
+DESCRIPTION:📍 Trpišovice\, Havlíčkův Brod\n💬 Odstranění stromu.\n\n🚒 CAS (H
+ S Světlá nad Sázavou)
+END:VEVENT
+BEGIN:VEVENT
+UID:423606061
+DTSTART:20261211T061439Z
+DTEND:20261211T071439Z
+DTSTAMP:20261211T061439Z
+SUMMARY:🚗 úklid místa - Velká Losenice
+LOCATION:Velká Losenice
+GEO:49.567113;15.824754
+URL:geo:49.567113,15.824754
+DESCRIPTION:📍 Velká Losenice\, Žďár nad Sázavou\n\n🚒 CAS (CHS Žďár nad Sáza
+ vou)
+END:VEVENT
+BEGIN:VEVENT
+UID:423607061
+DTSTART:20261211T061619Z
+DTEND:20261211T071619Z
+DTSTAMP:20261211T061619Z
+SUMMARY:🛠️ strom - Senožaty
+LOCATION:Senožaty
+GEO:49.556306;15.175908
+URL:geo:49.556306,15.175908
+DESCRIPTION:📍 Senožaty\, Pelhřimov\n💬 Odstranění stromu.\n\n🚒 CAS (Senožaty
+ )
+END:VEVENT
+BEGIN:VEVENT
+UID:423608061
+DTSTART:20261211T061657Z
+DTEND:20261211T071657Z
+DTSTAMP:20261211T061657Z
+SUMMARY:🛠️ strom - Velké Meziříčí
+LOCATION:Velké Meziříčí
+GEO:49.376145;15.946308
+URL:geo:49.376145,15.946308
+DESCRIPTION:📍 Svařenov\, Velké Meziříčí\, Žďár nad Sázavou\n💬 Odstranění st
+ romu.\n\n🚒 CAS (HS Velké Meziříčí)
 END:VEVENT
 END:VCALENDAR
