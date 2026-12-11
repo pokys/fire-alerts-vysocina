@@ -1062,8 +1062,8 @@ SUMMARY:🚗 úklid místa - Velká Losenice
 LOCATION:Velká Losenice
 GEO:49.567113;15.824754
 URL:geo:49.567113,15.824754
-DESCRIPTION:📍 Velká Losenice\, Žďár nad Sázavou\n💬 DN 2 OA bez zranění.\n\n
- 🚒 DA (CHS Žďár nad Sázavou)\n🚒 CAS (CHS Žďár nad Sázavou)
+DESCRIPTION:📍 Velká Losenice\, Žďár nad Sázavou\n💬 DN 2 OA. Bez zranění. Úk
+ lid vozovky.\n\n🚒 DA (CHS Žďár nad Sázavou)\n🚒 CAS (CHS Žďár nad Sázavou)
 END:VEVENT
 BEGIN:VEVENT
 UID:423607061
@@ -1193,6 +1193,18 @@ SUMMARY:🛠️ strom - Rovečné
 LOCATION:Rovečné
 GEO:49.603810;16.350380
 URL:geo:49.603810,16.350380
-DESCRIPTION:📍 Rovečné\, Žďár nad Sázavou\n\n🚒 DA (Vír)
+DESCRIPTION:📍 Rovečné\, Žďár nad Sázavou\n💬 Odstranění stromu.\n\n🚒 DA (Vír
+ )
+END:VEVENT
+BEGIN:VEVENT
+UID:423621061
+DTSTART:20261211T080451Z
+DTEND:20261211T090451Z
+DTSTAMP:20261211T080451Z
+SUMMARY:🛠️ ostatní - Okrouhlice
+LOCATION:Okrouhlice
+GEO:49.629883;15.502591
+URL:geo:49.629883,15.502591
+DESCRIPTION:📍 Okrouhlice\, Havlíčkův Brod\n\n🚒 CAS (CHS Havlíčkův Brod)
 END:VEVENT
 END:VCALENDAR
